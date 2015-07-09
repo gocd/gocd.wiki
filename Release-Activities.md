@@ -1,4 +1,6 @@
 These are the release activities to be performed when releasing Go
+## Review
+- Review pull requests for this milestone and take a call on testing.
 
 ## Installers 
 
