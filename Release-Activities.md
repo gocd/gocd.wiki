@@ -8,6 +8,7 @@ These are the release activities to be performed when releasing Go
 - Upload installers onto bintray.
 - Sign mac installers.
 - Generate solaris installers.
+- Test upgrade of versions
 
 ## API
 
