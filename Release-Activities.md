@@ -2,6 +2,10 @@ These are the release activities to be performed when releasing Go
 ## Review - Zabil/Jyoti
 - Review pull requests for this milestone and take a call on testing.
 
+## Sanity Testing
+ - On supported browsers - Zabil
+ - On supported platforms (part of installer testing)
+
 ## Installers 
 - Sign mac installers and testing - Ali/Pooja 
 - Windows and zip installers - Gundi
