@@ -8,13 +8,13 @@ These are the release activities to be performed when releasing Go
 
 ## Installers 
 - Sign mac installers and testing - Ali/Pooja 
-- Windows and zip installers - Gundi
+- Windows and zip installers - Srinivas
 - Linux (rpm/debian) installers - Ali/Pooja
-- Generate solaris installers. -- Jyoti
+- Check Solaris installers -- Aravind
 - Upload installers onto bintray - Ketan/Juhi
 - Mark the RC candidate/experimental build, as the supported build build (with green tick mark). Edit the file `http://download.go.cd/local/releases.json` on the download server and change `release_type` from `experimental` to `supported`. - Ketan/Juhi
 
-## API - Gundi
+## API - Srinivas
 
 - Publish new plugin-api.jar and update plugin java docs.
 
