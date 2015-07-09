@@ -1,6 +1,6 @@
 These are the release activities to be performed when releasing Go
 ## Review - Zabil/Jyoti
-- Review pull requests for this milestone and take a call on testing.
+- Review pull requests for this milestone and take a call on testing.-- done. zenhub boards "ready for QA" has the things pending to be tested.
 
 ## Sanity Testing
  - On supported browsers - Zabil
