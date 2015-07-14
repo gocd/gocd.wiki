@@ -48,5 +48,6 @@ These are the release activities to be performed when releasing Go
 
 ## Post release
 
+- [ ] Tag version in repository
 - [ ] Bump versions to 15.3. Edit `buildfile` to bump version numbers and run `./bn cruise:update_versions`
 - [ ] Tag Github with 15.3
