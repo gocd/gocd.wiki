@@ -52,5 +52,6 @@ These are the release activities to be performed when releasing Go.
 ## Post release
 
 - [ ] Tag version in repository
-- [ ] Bump versions to 15.3. Edit `buildfile` to bump version numbers and run `./bn cruise:update_versions`
+- [ ] Bump versions to next release. Edit `buildfile` to bump version numbers and run `./bn cruise:update_versions`
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
+- [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd
