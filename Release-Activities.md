@@ -3,19 +3,19 @@ These are the release activities to be performed when releasing Go.
 **WARNING**: Use this page as a "template", create a new issue with the contents of this page and do not alter this unless you're adding/removing item(s).
 
 ## Review
-- [x] Review pull requests for this milestone and take a call on testing.
+- [ ] Review pull requests for this milestone and take a call on testing.
 
 ## Sanity Testing
-- [x] On supported browsers
-- [x] On supported platforms (part of installer testing)
+- [ ] On supported browsers
+- [ ] On supported platforms (part of installer testing)
 
 ## Installers
 - [ ] Sign mac installers
 - [ ] Test signed Mac installers
-- [x] Zip installers
+- [ ] Zip installers
 - [ ] Windows installers
-- [x] Linux (rpm/debian) installers
-- [x] Check Solaris installers
+- [ ] Linux (rpm/debian) installers
+- [ ] Check Solaris installers
 - [ ] Upload installers onto bintray
 - [ ] Mark the RC candidate/experimental build, as the supported build build (with green tick mark). Edit the file `http://download.go.cd/local/releases.json` on the download server and change `release_type` from `experimental` to `supported`.
 
@@ -46,7 +46,7 @@ These are the release activities to be performed when releasing Go.
 ## Commercial stuff
 
 - [ ] Bump versions for BC and PG jars.
-- [x] Push BC and PG documentation to thoughtworks.com, if required.
+- [ ] Push BC and PG documentation to thoughtworks.com, if required.
 - [ ] Push BC and PG jars to the download server (send over link to the relevant people).
 
 ## Post release
