@@ -21,6 +21,7 @@ These are the release activities to be performed when releasing Go.
 
 - [ ] Small banner on http://go.cd website announcing the release (this would be removed after few days).
 - [ ] Update `www.go.cd/documentation/user/current/` to point to latest version
+- [ ] Update `www.go.cd/documentation/developer/current/` to point to latest version
 - [ ] Create/update release notes on http://www.go.cd/releases/.
 - [ ] Update api.go.cd's "current" to point to latest version.
 
