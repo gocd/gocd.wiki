@@ -9,9 +9,6 @@ These are the release activities to be performed when releasing Go.
 - [ ] On supported browsers
 - [ ] On supported platforms (part of installer testing)
 
-## Instance updates
-- [ ] Update docker instances
-
 ## API
 - [ ] Check new plugin-api.jar and update plugin java docs.
 
@@ -41,3 +38,5 @@ These are the release activities to be performed when releasing Go.
 - [ ] Bump versions to next release. Edit `buildfile` to bump version numbers and run `./bn cruise:update_versions`
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
 - [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd
+- [ ] Update docker instances
+
