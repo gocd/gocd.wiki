@@ -15,10 +15,12 @@ These are the release activities to be performed when releasing Go.
 ## Website and Docs
 
 - [ ] Small banner on http://go.cd website announcing the release (this would be removed after few days).
-- [ ] Update `docs.go.cd/user/current/` to point to latest version
-- [ ] Update `developer.go.cd/current/` to point to latest version
 - [ ] Create/update release notes on http://www.go.cd/releases/.
-- [ ] Update api.go.cd's "current" to point to latest version.
+- [ ] Update various doc sites's `/current` and create a release branch
+  - [ ] docs.go.cd
+  - [ ] developer.go.cd
+  - [ ] api.go.cd
+  - [ ] plugin-api.go.cd
 
 ## Publicize
 
@@ -30,6 +32,7 @@ These are the release activities to be performed when releasing Go.
 - [ ] Bump versions for BC and PG jars.
 - [ ] Push BC and PG documentation to thoughtworks.com, if required.
 - [ ] Push BC and PG jars to the download server (send over link to the relevant people).
+
 
 ## Post release
 
