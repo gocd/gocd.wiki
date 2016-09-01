@@ -13,7 +13,6 @@ These are the release activities to be performed when releasing Go.
 
 ## Website and Docs
 
-- [ ] Small banner on http://go.cd website announcing the release (this would be removed after few days).
 - [ ] Create/update release notes on http://www.go.cd/releases/.
 - [ ] Update various doc sites's `/current` and create a release branch
   - [ ] docs.go.cd
@@ -42,4 +41,3 @@ These are the release activities to be performed when releasing Go.
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
 - [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd and go05
 - [ ] Update docker instances
-
