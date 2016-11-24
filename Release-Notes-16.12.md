@@ -24,15 +24,20 @@ Then associate your profile with a job of your choice
 
 ## Other Improvements
 
-* [`fddc9fe`](https://github.com/gocd/gocd/commit/fddc9fe2187a87720c0bb2a222af95d7029312c2) Improve performance of downloading of agent jars and reduce the load on the server when an upgrade causes all agents to download the agent jars.
+* [`fddc9fe`](https://github.com/gocd/gocd/commit/fddc9fe2187a87720c0bb2a222af95d7029312c2) Improve performance of downloading of agent jars.
+
+  This helps reduce load on the server when a server upgrade causes all agents to download the agent jars.
+
 * [`5387e21`](https://github.com/gocd/gocd/commit/5387e2171ff4bd9aff68d3649f1e3ad5b13b44d5) Handling cleanup of agent and launcher jars from previous version of agent during an upgrade ([#2789](https://github.com/gocd/gocd/issues/2789))
-* [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234))
+* [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234)). 
+
+  Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories.
 
 ## Bug Fixes
 
 * [`b34da2d`](https://github.com/gocd/gocd/commit/b34da2d28d6d0ba4e5d36a0a2d314e67b25d41a7) Bug fixes to ensure that `git gc` on the config repository works as expected.
 * [`a34c6dc`](https://github.com/gocd/gocd/commit/a34c6dcc4dd3c5869b72e976af70779536511b07) Allow dots in the repository and package id. ([#2844](https://github.com/gocd/gocd/issues/2844))
-
+* Miscellaneous fixes to the new quick edit pages
 
 ## Breaking changes
 
