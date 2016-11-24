@@ -1,0 +1,89 @@
+## New features
+
+### Elastic Agents
+
+Elastic agents are now a fully supported feature in GoCD.
+
+To be able to use elastic agents, you should install an existing [elastic-agent plugin](https://www.go.cd/plugins), or [write your own](https://plugin-api.go.cd/current/elastic-agents). Once the plugin is installed you must configure a profile that you can then associate with the jobs that require elastic agents.
+
+Select "Elastic Agent Profiles" from the "Admin" menu to create a profile for your agent instance. 
+
+> ![Elastic Agent Profiles menu](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/admin-menu.png)
+
+Then create a profile
+
+> ![Create Elastic Agent profile](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/elastic-profiles-add-new.png)
+
+Then associate your profile with a job of your choice
+
+> ![Associate Profile With Job](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/associate-with-job.png)
+
+## API Enhancements
+
+* [`9aabf48`](https://github.com/gocd/gocd/commit/9aabf482c593a3b54ceac05aac8b6a3ba1d4889c) Introduce API V2 of [Plugin Info](https://api.go.cd/current/#plugin-info) to provide complete metadata for plugin type 'package-repository'.
+
+## Other Improvements
+
+* [`fddc9fe`](https://github.com/gocd/gocd/commit/fddc9fe2187a87720c0bb2a222af95d7029312c2) Improve performance of downloading of agent jars and reduce the load on the server when an upgrade causes all agents to download the agent jars.
+* [`5387e21`](https://github.com/gocd/gocd/commit/5387e2171ff4bd9aff68d3649f1e3ad5b13b44d5) Handling cleanup of agent and launcher jars from previous version of agent during an upgrade ([#2789](https://github.com/gocd/gocd/issues/2789))
+* [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234))
+
+## Bug Fixes
+
+* [`b34da2d`](https://github.com/gocd/gocd/commit/b34da2d28d6d0ba4e5d36a0a2d314e67b25d41a7) Bug fixes to ensure that `git gc` on the config repository works as expected.
+* [`a34c6dc`](https://github.com/gocd/gocd/commit/a34c6dcc4dd3c5869b72e976af70779536511b07) Allow dots in the repository and package id. ([#2844](https://github.com/gocd/gocd/issues/2844))
+
+
+## Breaking changes
+
+## Deprecations
+
+Features that become superseded or irrelevant become *deprecated*, and are scheduled to be removed in some timeframe.
+
+The following features have been deprecated, along with the timeframe when they will be removed
+
+- As of release 16.11, version 1 of the [Templates API](https://api.go.cd/current/#template-config) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 2 of the API is available, and users are encouraged to use it.
+
+- As of release 16.10, version 2 of the [Agents API](https://api.go.cd/current/#agents) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 4 of this API is backward compatible, and users are encouraged to use it.
+-   As of release 16.5, Java 7 support was deprecated. Java 7 support will be removed in 17.1 release (scheduled to be released in January 2017). GoCD works great with Java 8, and users are encouraged to use it.
+-   As of release 16.7, version 1 of the [Pipeline Config API](https://api.go.cd/current/#pipeline-config) was deprecated. This version of the API will be removed in 16.10 release (scheduled to be released in Oct 2016). Version 2 of this API is backward compatible, and users are encouraged to use it.
+-   As of release 16.7, Java API based Go Plugins have been deprecated. Support for running these plugins will be removed in 17.1 (scheduled to be released in January 2017). Plugin developers are encouraged to upgrade their plugins to use [JSON message based plugin API.](https://plugin-api.go.cd/current/tasks) to build plugins.
+
+    Below is the list of plugins that will stop working in 17.1.
+
+    ##### Package plugins
+
+    -   [Maven (Nexus) repository poller](https://github.com/aresok/go-maven-poller)
+    -   [Docker Registry Poller - 1](https://github.com/hammerdr/go-docker-registry-poller)
+    -   [Docker Registry Poller - 2](https://github.com/decoomanj/gocd-docker-material-poller)
+    -   [Puppet Forge repository poller](https://github.com/drrb/go-puppet-forge-poller)
+    -   [Debian repository poller](https://github.com/gocd-contrib/deb-repo-poller)
+    -   [Cloud Foundry poller](https://github.com/Sounie/springer-gocd-cloudfoundry-plugin/blob/master/README.md)
+    -   [Nuget repository poller](https://github.com/ThoughtWorksInc/go-nuget-poller-plugin/)
+    -   [Generic Artifactory poller](https://github.com/varchev/go-generic-artifactory-poller)
+    -   [NPM repository poller](https://github.com/varchev/go-npm-poller)
+
+    ##### Task plugins
+
+    -   [MSBuild Task](https://github.com/akanyer/gocd-msbuild-taskplugin/blob/master/README.md)
+    -   [XUnit Converter](https://github.com/gocd-contrib/xunit-converter-task)
+    -   [Publish to S3](https://github.com/indix-eng/gocd-s3-artifacts)
+    -   [Fetch from S3](https://github.com/indix-eng/gocd-s3-artifacts)
+    -   [Powershell Task](https://github.com/manojlds/gocd-powershell-runner/blob/master/README.md)
+    -   [RapidDeploy Package Builder](https://github.com/MidVision/go-rapiddeploy/wiki#rapiddeploy-package-repository-plugin)
+    -   [RapidDeploy Job Runner](https://github.com/MidVision/go-rapiddeploy/wiki#rapiddeploy-job-runner-task-plugin)
+    -   [Maven Task Plugin](https://github.com/ruckc/gocd-maven-plugin)
+    -   [Publish to Artifactory](https://github.com/tusharm/go-artifactory-plugin)
+
+    ##### Task plugins
+
+    -   [MSBuild Task](https://github.com/akanyer/gocd-msbuild-taskplugin/blob/master/README.md)
+    -   [XUnit Converter](https://github.com/gocd-contrib/xunit-converter-task)
+    -   [Publish to S3](https://github.com/indix-eng/gocd-s3-artifacts)
+    -   [Fetch from S3](https://github.com/indix-eng/gocd-s3-artifacts)
+    -   [Powershell Task](https://github.com/manojlds/gocd-powershell-runner/blob/master/README.md)
+    -   [RapidDeploy Package Builder](https://github.com/MidVision/go-rapiddeploy/wiki#rapiddeploy-package-repository-plugin)
+    -   [RapidDeploy Job Runner](https://github.com/MidVision/go-rapiddeploy/wiki#rapiddeploy-job-runner-task-plugin)
+    -   [Maven Task Plugin](https://github.com/ruckc/gocd-maven-plugin)
+    -   [Publish to Artifactory](https://github.com/tusharm/go-artifactory-plugin)
+
