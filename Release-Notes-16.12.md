@@ -20,9 +20,9 @@ Then associate your profile with a job of your choice
 
 ## API Enhancements
 
-* [`8952af2`](https://www.github.com/gocd/gocd/commit/8952af2168feca77c1e2115d0300ae1e521fa5ff) [API] (https://api.go.cd/16.12.0/#packages) to manage Packages.
+* [`8952af2`](https://www.github.com/gocd/gocd/commit/8952af2168feca77c1e2115d0300ae1e521fa5ff) [API] (https://api.go.cd/current/#packages) to manage Packages.
 
-* [`e599a23`] (https://github.com/gocd/gocd/commit/e599a230697f26ad51596d50c7d38ec851aa00c6) [API] (https://api.go.cd/16.12.0/#package-repositories) to manage package repositories.
+* [`e599a23`] (https://github.com/gocd/gocd/commit/e599a230697f26ad51596d50c7d38ec851aa00c6) [API] (https://api.go.cd/current/#package-repositories) to manage package repositories.
 
 * [`9aabf48`](https://github.com/gocd/gocd/commit/9aabf482c593a3b54ceac05aac8b6a3ba1d4889c) Introduce API V2 of [Plugin Info](https://api.go.cd/current/#plugin-info) to provide complete metadata for plugin type 'package-repository'.
 
@@ -59,13 +59,11 @@ Features that become superseded or irrelevant become *deprecated*, and are sched
 The following features have been deprecated, along with the timeframe when they will be removed
 
 - As of release 16.12, version 1 of the [Plugin Info API] (https://api.go.cd/current/#get-all-plugin-info) is deprecated. This version of the API will be removed in 17.2 release (scheduled to be released in Feb 2017). Version 2 of the API is available, and users are encouraged to use it.
-
 - As of release 16.11, version 1 of the [Templates API](https://api.go.cd/current/#template-config) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 2 of the API is available, and users are encouraged to use it.
-
 - As of release 16.10, version 2 of the [Agents API](https://api.go.cd/current/#agents) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 4 of this API is backward compatible, and users are encouraged to use it.
--   As of release 16.5, Java 7 support was deprecated. Java 7 support will be removed in 17.1 release (scheduled to be released in January 2017). GoCD works great with Java 8, and users are encouraged to use it.
--   As of release 16.7, version 1 of the [Pipeline Config API](https://api.go.cd/current/#pipeline-config) was deprecated. This version of the API will be removed in 16.10 release (scheduled to be released in Oct 2016). Version 2 of this API is backward compatible, and users are encouraged to use it.
--   As of release 16.7, Java API based Go Plugins have been deprecated. Support for running these plugins will be removed in 17.1 (scheduled to be released in January 2017). Plugin developers are encouraged to upgrade their plugins to use [JSON message based plugin API.](https://plugin-api.go.cd/current/tasks) to build plugins.
+- As of release 16.5, Java 7 support was deprecated. Java 7 support will be removed in 17.1 release (scheduled to be released in January 2017). GoCD works great with Java 8, and users are encouraged to use it.
+- As of release 16.7, version 1 of the [Pipeline Config API](https://api.go.cd/current/#pipeline-config) was deprecated. This version of the API will be removed in 16.10 release (scheduled to be released in Oct 2016). Version 2 of this API is backward compatible, and users are encouraged to use it.
+- As of release 16.7, Java API based Go Plugins have been deprecated. Support for running these plugins will be removed in 17.1 (scheduled to be released in January 2017). Plugin developers are encouraged to upgrade their plugins to use [JSON message based plugin API.](https://plugin-api.go.cd/current/tasks) to build plugins.
 
     Below is the list of plugins that will stop working in 17.1.
 
