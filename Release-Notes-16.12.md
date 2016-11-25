@@ -52,6 +52,8 @@ Then associate your profile with a job of your choice
 
 ## Breaking changes
 
+- [`5052154`](https://github.com/gocd/gocd/commit/5052154a4fed53d884d40b0114b9efc06b20434f) Removed Pipeline Config API V1. This API was deprecated since 16.7 and has been replaced with version 3. Version 3 of the API is available, and users are encouraged to use it.
+
 ## Deprecations
 
 Features that become superseded or irrelevant become *deprecated*, and are scheduled to be removed in some timeframe.
