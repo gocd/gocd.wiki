@@ -58,6 +58,8 @@ Features that become superseded or irrelevant become *deprecated*, and are sched
 
 The following features have been deprecated, along with the timeframe when they will be removed
 
+- As of release 16.12, version 1 of the [Plugin Info API] (https://api.go.cd/current/#get-all-plugin-info) is deprecated. This version of the API will be removed in 17.2 release (scheduled to be released in Feb 2017). Version 2 of the API is available, and users are encouraged to use it.
+
 - As of release 16.11, version 1 of the [Templates API](https://api.go.cd/current/#template-config) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 2 of the API is available, and users are encouraged to use it.
 
 - As of release 16.10, version 2 of the [Agents API](https://api.go.cd/current/#agents) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 4 of this API is backward compatible, and users are encouraged to use it.
