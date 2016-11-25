@@ -20,6 +20,10 @@ Then associate your profile with a job of your choice
 
 ## API Enhancements
 
+* [`8952af2`](https://www.github.com/gocd/gocd/commit/8952af2168feca77c1e2115d0300ae1e521fa5ff) [API] (https://api.go.cd/16.12.0/#packages) to manage Packages.
+
+* [`e599a23`] (https://github.com/gocd/gocd/commit/e599a230697f26ad51596d50c7d38ec851aa00c6) [API] (https://api.go.cd/16.12.0/#package-repositories) to manage package repositories.
+
 * [`9aabf48`](https://github.com/gocd/gocd/commit/9aabf482c593a3b54ceac05aac8b6a3ba1d4889c) Introduce API V2 of [Plugin Info](https://api.go.cd/current/#plugin-info) to provide complete metadata for plugin type 'package-repository'.
 
 ## Other Improvements
@@ -32,12 +36,19 @@ Then associate your profile with a job of your choice
 * [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234)). 
 
   Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories.
+* [`4d94829`] (https://www.github.com/gocd/gocd/commit/4d94829b5f246b82351aa64c7d447f7c7fb9bc7d) Settings image in stage and job detail page.
+* [`b97b635`] (https://github.com/gocd/gocd/commit/b97b6359ea4cbbab6a6a396c5d6a62a8fe3cc5b4) Generate additional windows installers to be able to package 32 bit and 64 bit jre.
 
 ## Bug Fixes
 
 * [`b34da2d`](https://github.com/gocd/gocd/commit/b34da2d28d6d0ba4e5d36a0a2d314e67b25d41a7) Bug fixes to ensure that `git gc` on the config repository works as expected.
 * [`a34c6dc`](https://github.com/gocd/gocd/commit/a34c6dcc4dd3c5869b72e976af70779536511b07) Allow dots in the repository and package id. ([#2844](https://github.com/gocd/gocd/issues/2844))
-* Miscellaneous fixes to the new quick edit pages
+* Miscellaneous fixes to the new quick edit and agents pages.
+
+## Library upgrades
+
+* [`4aa1c56`] (https://www.github.com/gocd/gocd/commit/4aa1c562e6c055bf18a32df87e4d54be3f267c21) Bump JRuby to 1.7.26 from 1.7.11.
+* [`f4bce94`] (https://www.github.com/gocd/gocd/commit/f4bce94a14e088caf7baf6dd9979cf69e0681146) Upgrading Jgit to 4.5.0.201609210915-r.
 
 ## Breaking changes
 
