@@ -60,11 +60,12 @@ Features that become superseded or irrelevant become *deprecated*, and are sched
 
 The following features have been deprecated, along with the timeframe when they will be removed
 
+- As of release 16.12, the [OpenSocial gadgets](https://en.wikipedia.org/wiki/OpenSocial) have been deprecated. This feature will be removed in 17.1 (scheduled to be released in Jan 2017). This has been done for a few of reasons —
+  (a) there's not enough evidence of many users using this feature in a way that'll impact their usage of GoCD
+  (b) the underlying implementation framework ([Apache Shindig](https://shindig.apache.org/)) hasn't been maintained for quite some time and contain several security vulnerabilities
 - As of release 16.12, version 1 of the [Plugin Info API] (https://api.go.cd/current/#get-all-plugin-info) is deprecated. This version of the API will be removed in 17.2 release (scheduled to be released in Feb 2017). Version 2 of the API is available, and users are encouraged to use it.
 - As of release 16.11, version 1 of the [Templates API](https://api.go.cd/current/#template-config) is deprecated. This version of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 2 of the API is available, and users are encouraged to use it.
-
 - As of release 16.12, version 2 and version 3 of the [Agents API](https://api.go.cd/current/#agents) is deprecated. Version 2 of Agents API was introduced in 15.3.0 and version 3 of the API was introduced in 16.8. These versions of the API will be removed in 17.1 release (scheduled to be released in Jan 2017). Version 4 of this API is backward compatible, and users are encouraged to use it.
-
 - As of release 16.5, Java 7 support was deprecated. Java 7 support will be removed in 17.1 release (scheduled to be released in January 2017). GoCD works great with Java 8, and users are encouraged to use it.
 - As of release 16.12, version 2 of the [Pipeline Config API](https://api.go.cd/current/#pipeline-config) is deprecated. This version of the API will be removed in 17.2 release (scheduled to be released in Feb 2017). Version 3 of this API is backward compatible, and users are encouraged to use it.
 - As of release 16.7, Java API based Go Plugins have been deprecated. Support for running these plugins will be removed in 17.1 (scheduled to be released in January 2017). Plugin developers are encouraged to upgrade their plugins to use [JSON message based plugin API.](https://plugin-api.go.cd/current/tasks) to build plugins.
