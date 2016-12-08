@@ -2,7 +2,7 @@
 
 ### UI Refresh
 
-The entire application has been refreshed to a newer flat look. You many notice a few things not align properly, please log an issue on [GitHub](https://github.com/gocd/gocd/issues) to give us feedback.
+The entire application has been refreshed to a newer flat look. You may notice a few things are not aligned properly. Please log an issue on [GitHub](https://github.com/gocd/gocd/issues) to give us feedback.
 
 ### Agents Page
 
@@ -12,9 +12,9 @@ This is a new page for managing agents, which is more light weight and snappier 
 
 ### Elastic Agents
 
-Elastic agents are now a fully supported feature in GoCD.
+Elastic agents is now a fully supported feature in GoCD.
 
-To be able to use elastic agents, you should install an existing [elastic-agent plugin](https://www.go.cd/plugins), or [write your own](https://plugin-api.go.cd/current/elastic-agents). Once the plugin is installed you must configure an "elastic agent profile" that you can then associate with the jobs that require elastic agents.
+To be able to use elastic agents, you should install an existing [elastic-agent plugin](https://www.go.cd/plugins), or [write your own](https://plugin-api.go.cd/current/elastic-agents). Once the plugin is installed you must configure an "elastic agent profile" that you can associate with the jobs that require elastic agents.
 
 > **Elastic Agent Profile**: Elastic agent profiles are used to describe the configuration of your elastic agent instance. For example, for an AWS plugin that manages EC2 instances, your profile may contain configuration about to the AMI ID, the instance type, region and availability zones to run a particular type of job.
 
@@ -24,11 +24,11 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
 
 > ![Elastic Agent Profiles menu](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/admin-menu.png)
 
-- Then create a new elastic agent profile
+- Then create a new elastic agent profile.
 
 > ![Create Elastic Agent profile](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/elastic-profiles-add-new.png)
 
-- Then associate your profile with a job of your choice
+- Then associate your profile with a job of your choice.
 
 > ![Associate Profile With Job](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/associate-with-job.png)
 
@@ -69,6 +69,8 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
 ## Breaking changes
 
 - [`5052154`](https://github.com/gocd/gocd/commit/5052154a4fed53d884d40b0114b9efc06b20434f) Removed Pipeline Config API V1. This API was deprecated since 16.7 and has been replaced with version 3. Version 3 of the API is available, and users are encouraged to use it.
+
+- Microsoft Internet Explorer versions older than 11 are no longer supported. Please use IE 11 or higher. [Microsoft Edge](https://www.microsoft.com/en-in/windows/microsoft-edge) is recommended
 
 ## Deprecations
 
