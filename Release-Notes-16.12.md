@@ -47,7 +47,7 @@ Users can now directly navigate to the pipeline settings page from the stage and
 
 * [`8952af2`](https://www.github.com/gocd/gocd/commit/8952af2168feca77c1e2115d0300ae1e521fa5ff) [API] (https://api.go.cd/current/#packages) to manage Packages.
 
-* [`e599a23`] (https://github.com/gocd/gocd/commit/e599a230697f26ad51596d50c7d38ec851aa00c6) [API] (https://api.go.cd/current/#package-repositories) to manage package repositories.
+* [`e599a23`](https://github.com/gocd/gocd/commit/e599a230697f26ad51596d50c7d38ec851aa00c6) [API] (https://api.go.cd/current/#package-repositories) to manage package repositories.
 
 * [`9aabf48`](https://github.com/gocd/gocd/commit/9aabf482c593a3b54ceac05aac8b6a3ba1d4889c) Introduce API V2 of [Plugin Info](https://api.go.cd/current/#plugin-info) to provide complete metadata for plugin type 'package-repository'.
 
@@ -59,7 +59,7 @@ Users can now directly navigate to the pipeline settings page from the stage and
 
 * [`5387e21`](https://github.com/gocd/gocd/commit/5387e2171ff4bd9aff68d3649f1e3ad5b13b44d5) Handling cleanup of agent and launcher jars from previous version of agent during an upgrade ([#2789](https://github.com/gocd/gocd/issues/2789))
 
-* [`b97b635`] (https://github.com/gocd/gocd/commit/b97b6359ea4cbbab6a6a396c5d6a62a8fe3cc5b4) Generate additional windows installers to be able to package 32 bit and 64 bit jre.
+* [`b97b635`](https://github.com/gocd/gocd/commit/b97b6359ea4cbbab6a6a396c5d6a62a8fe3cc5b4) Generate additional windows installers to be able to package 32 bit and 64 bit jre.
 
 ## Bug Fixes
 
@@ -69,8 +69,8 @@ Users can now directly navigate to the pipeline settings page from the stage and
 
 ## Library upgrades
 
-* [`4aa1c56`] (https://www.github.com/gocd/gocd/commit/4aa1c562e6c055bf18a32df87e4d54be3f267c21) Bump JRuby to 1.7.26 from 1.7.11.
-* [`f4bce94`] (https://www.github.com/gocd/gocd/commit/f4bce94a14e088caf7baf6dd9979cf69e0681146) Upgrading Jgit to 4.5.0.201609210915-r.
+* [`4aa1c56`](https://www.github.com/gocd/gocd/commit/4aa1c562e6c055bf18a32df87e4d54be3f267c21) Bump JRuby to 1.7.26 from 1.7.11.
+* [`f4bce94`](https://www.github.com/gocd/gocd/commit/f4bce94a14e088caf7baf6dd9979cf69e0681146) Upgrading Jgit to 4.5.0.201609210915-r.
 
 ## Breaking changes
 
