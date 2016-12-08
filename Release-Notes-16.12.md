@@ -1,12 +1,22 @@
 ## New features
 
+### UI Refresh
+
+The entire application has been refreshed to a newer flat look. You many notice a few things not align properly, please log an issue on [GitHub](https://github.com/gocd/gocd/issues) to give us feedback.
+
+### Agents Page
+
+This is a new page for managing agents, which is a more light weight and snappier than the existing agents page. The old page is still available, should you see an issue with the new page. We encourage you to log an issue on [GitHub](https://github.com/gocd/gocd/issues) to give us feedback.
+
+> ![Agents Page](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/agents-page.png)
+
 ### Elastic Agents
 
 Elastic agents are now a fully supported feature in GoCD.
 
 To be able to use elastic agents, you should install an existing [elastic-agent plugin](https://www.go.cd/plugins), or [write your own](https://plugin-api.go.cd/current/elastic-agents). Once the plugin is installed you must configure a profile that you can then associate with the jobs that require elastic agents.
 
-Select "Elastic Agent Profiles" from the "Admin" menu to create a profile for your agent instance. 
+Select "Elastic Agent Profiles" from the "Admin" menu to create a profile for your agent instance.
 
 > ![Elastic Agent Profiles menu](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/admin-menu.png)
 
@@ -33,7 +43,7 @@ Then associate your profile with a job of your choice
   This helps reduce load on the server when a server upgrade causes all agents to download the agent jars.
 
 * [`5387e21`](https://github.com/gocd/gocd/commit/5387e2171ff4bd9aff68d3649f1e3ad5b13b44d5) Handling cleanup of agent and launcher jars from previous version of agent during an upgrade ([#2789](https://github.com/gocd/gocd/issues/2789))
-* [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234)). 
+* [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234)).
 
   Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories.
 * [`4d94829`] (https://www.github.com/gocd/gocd/commit/4d94829b5f246b82351aa64c7d447f7c7fb9bc7d) Settings image in stage and job detail page.
@@ -107,4 +117,3 @@ The following features have been deprecated, along with the timeframe when they 
     -   [RapidDeploy Job Runner](https://github.com/MidVision/go-rapiddeploy/wiki#rapiddeploy-job-runner-task-plugin)
     -   [Maven Task Plugin](https://github.com/ruckc/gocd-maven-plugin)
     -   [Publish to Artifactory](https://github.com/tusharm/go-artifactory-plugin)
-
