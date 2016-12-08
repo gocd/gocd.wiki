@@ -14,19 +14,25 @@ This is a new page for managing agents, which is a more light weight and snappie
 
 Elastic agents are now a fully supported feature in GoCD.
 
-To be able to use elastic agents, you should install an existing [elastic-agent plugin](https://www.go.cd/plugins), or [write your own](https://plugin-api.go.cd/current/elastic-agents). Once the plugin is installed you must configure a profile that you can then associate with the jobs that require elastic agents.
+To be able to use elastic agents, you should install an existing [elastic-agent plugin](https://www.go.cd/plugins), or [write your own](https://plugin-api.go.cd/current/elastic-agents). Once the plugin is installed you must configure an "elastic agent profile" that you can then associate with the jobs that require elastic agents.
 
-Select "Elastic Agent Profiles" from the "Admin" menu to create a profile for your agent instance.
+> **Elastic Agent Profile**: Elastic agent profiles are used to describe the configuration of your elastic agent instance. For example, for an AWS plugin that manages EC2 instances, your profile may contain configuration about to the AMI ID, the instance type, region and availability zones to run a particular type of job.
+
+#### Configuring your jobs to use elastic-agents
+
+- Select "Elastic Agent Profiles" from the "Admin" menu to create a profile for your agent instance.
 
 > ![Elastic Agent Profiles menu](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/admin-menu.png)
 
-Then create a profile
+- Then create a new elastic agent profile
 
 > ![Create Elastic Agent profile](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/elastic-profiles-add-new.png)
 
-Then associate your profile with a job of your choice
+- Then associate your profile with a job of your choice
 
 > ![Associate Profile With Job](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/associate-with-job.png)
+
+- When you trigger the particular job — it will run on an elastic agent matching the profile of your choice.
 
 ## API Enhancements
 
