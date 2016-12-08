@@ -6,7 +6,7 @@ The entire application has been refreshed to a newer flat look. You many notice 
 
 ### Agents Page
 
-This is a new page for managing agents, which is a more light weight and snappier than the existing agents page. The old page is still available, should you see an issue with the new page. We encourage you to log an issue on [GitHub](https://github.com/gocd/gocd/issues) to give us feedback.
+This is a new page for managing agents, which is more light weight and snappier than the existing agents page. The old page is still available, should you see an issue with the new page. We encourage you to log an issue on [GitHub](https://github.com/gocd/gocd/issues) to give us feedback.
 
 > ![Agents Page](https://raw.githubusercontent.com/wiki/gocd/gocd/release-notes-16.12/agents-page.png)
 
