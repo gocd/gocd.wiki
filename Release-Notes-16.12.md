@@ -34,6 +34,9 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
 
 - When you trigger the particular job — it will run on an elastic agent matching the profile of your choice.
 
+### TFS Upgrade
+  We have upgraded to [TEE](https://github.com/Microsoft/team-explorer-everywhere) SDK 14.0.3. Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories. 
+
 ## API Enhancements
 
 * [`8952af2`](https://www.github.com/gocd/gocd/commit/8952af2168feca77c1e2115d0300ae1e521fa5ff) [API] (https://api.go.cd/current/#packages) to manage Packages.
@@ -49,10 +52,9 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
   This helps reduce load on the server when a server upgrade causes all agents to download the agent jars.
 
 * [`5387e21`](https://github.com/gocd/gocd/commit/5387e2171ff4bd9aff68d3649f1e3ad5b13b44d5) Handling cleanup of agent and launcher jars from previous version of agent during an upgrade ([#2789](https://github.com/gocd/gocd/issues/2789))
-* [`6f251e3`](https://github.com/gocd/gocd/commit/6f251e35727ce2c30fe86786d3e8a648743c5bde) Upgrade to TFS SDK 14.0.3 ([#234](https://github.com/gocd/gocd/issues/234)).
 
-  Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories.
-* [`4d94829`] (https://www.github.com/gocd/gocd/commit/4d94829b5f246b82351aa64c7d447f7c7fb9bc7d) Settings image in stage and job detail page.
+* [`4d94829`] (https://www.github.com/gocd/gocd/commit/4d94829b5f246b82351aa64c7d447f7c7fb9bc7d) Provided a link to the pipeline settings image in the stage and job detail page.
+
 * [`b97b635`] (https://github.com/gocd/gocd/commit/b97b6359ea4cbbab6a6a396c5d6a62a8fe3cc5b4) Generate additional windows installers to be able to package 32 bit and 64 bit jre.
 
 ## Bug Fixes
