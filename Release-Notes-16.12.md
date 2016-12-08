@@ -35,7 +35,13 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
 - When you trigger the particular job — it will run on an elastic agent matching the profile of your choice.
 
 ### TFS Upgrade
-  We have upgraded to [TEE](https://github.com/Microsoft/team-explorer-everywhere) SDK 14.0.3. Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories. 
+
+We have upgraded to [TEE](https://github.com/Microsoft/team-explorer-everywhere) SDK 14.0.3. Users will now be able to use GoCD with TFS 2012, 2013, 2015 and [Visual Studio Team Services](https://www.visualstudio.com/team-services/). Please file an issue if you're having issues connecting to TFS repositories. 
+
+### Pipeline Edit Link
+
+Users can now directly navigate to the pipeline settings page from the stage and job detail page.
+
 
 ## API Enhancements
 
@@ -52,8 +58,6 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
   This helps reduce load on the server when a server upgrade causes all agents to download the agent jars.
 
 * [`5387e21`](https://github.com/gocd/gocd/commit/5387e2171ff4bd9aff68d3649f1e3ad5b13b44d5) Handling cleanup of agent and launcher jars from previous version of agent during an upgrade ([#2789](https://github.com/gocd/gocd/issues/2789))
-
-* [`4d94829`] (https://www.github.com/gocd/gocd/commit/4d94829b5f246b82351aa64c7d447f7c7fb9bc7d) Provided a link to the pipeline settings image in the stage and job detail page.
 
 * [`b97b635`] (https://github.com/gocd/gocd/commit/b97b6359ea4cbbab6a6a396c5d6a62a8fe3cc5b4) Generate additional windows installers to be able to package 32 bit and 64 bit jre.
 
@@ -78,7 +82,9 @@ To be able to use elastic agents, you should install an existing [elastic-agent 
 
 Features that become superseded or irrelevant become *deprecated*, and are scheduled to be removed in some timeframe.
 
-The following features have been deprecated, along with the timeframe when they will be removed
+The following features have been deprecated, along with the timeframe when they will be removed.
+
+- We shall be stopping support for git versions older than 1.9 in three months time (Feb 2017). Users are recommended to upgrade git on the GoCD server and agents (if git is used as a material). We are aware that the linux distributions have an older version of git installed by default. Please refer to [this](https://www.softwarecollections.org/en/scls/rhscl/git19/) and/or [this](http://askubuntu.com/questions/571549/git-1-7-9-5-upgrade-to-current-release-of-git-2-x-on-ubuntu-12-04/571633#571633) to upgrade git.  
 
 - As of release 16.12, the [OpenSocial gadgets](https://en.wikipedia.org/wiki/OpenSocial) have been deprecated. This feature will be removed in 17.1 (scheduled to be released in Jan 2017). This has been done for a few of reasons —
   (a) there's not enough evidence of many users using this feature in a way that'll impact their usage of GoCD
