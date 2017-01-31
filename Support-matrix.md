@@ -1,0 +1,33 @@
+I just want to put together a table of what's supported and what's not. And the time lines for deprecations of various tools and operating systems.
+
+This table does not list what GoCD supports.
+
+**NOTE:** Please do not change this without consulting with the team.
+
+### OS Support
+
+Operating System | Version | Upstream EOL Date
+-----------------|---------|------------------
+RHEL/CentOS      | 5       | March 31, 2017
+RHEL/CentOS      | 6       | November 30, 2020
+RHEL/CentOS      | 7       | June 30, 2024
+Ubuntu LTS       | 12.04   | April 30, 2017
+Ubuntu LTS       | 14.04   | April 30, 2019
+Ubuntu LTS       | 16.04   | April 30, 2021
+Debian           | 7.0     | April 26, 2016
+Debian           | 8.0     | June 6, 2018
+Fedora           | 24      | July , 2017(tentative)
+Fedora           | 25      | One month after fedora 27 release
+
+- Dates for RedHat - https://access.redhat.com/support/policy/updates/errata/#Life_Cycle_Dates
+- Dates for Ubuntu - https://www.ubuntu.com/info/release-end-of-life
+- Dates for Debian - https://wiki.debian.org/DebianReleases#Production_Releases
+- Dates for Fedora - Fedora maintains Release X for one month after release of X+1. Refer Fedora [LifeCycle](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle). Refer [here](https://fedoraproject.org/wiki/Releases/26/Schedule) Fedora 26 release schedule
+
+### SCM Tool support
+
+Tool       | Minimum Version | Why
+-----------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Git        | 1.7.1           | Version supported on RHEL 6. Debian 7 ships with [1.7.10](https://packages.debian.org/wheezy/git), upgradable to [1.9.1](https://packages.debian.org/wheezy-backports/git) via `wheezy-backports`
+Mercurial  | 2.2.2           | Supported on RHEL via ruby `rpmforge-extras`. Debian 7 ships with [2.2.2](https://packages.debian.org/wheezy/mercurial), upgradable to [3.1.2](https://packages.debian.org/wheezy-backports/mercurial) via `wheezy-backports`
+Subversion | 1.6.11          | Version supported on RHEL 6. Debian 7 ships with [1.6.17](https://packages.debian.org/wheezy/subversion, upgradable to [1.8.10](https://packages.debian.org/wheezy-backports/subversion) via `wheezy-backports`
