@@ -18,11 +18,14 @@ Debian           | 7.0     | April 26, 2016
 Debian           | 8.0     | June 6, 2018
 Fedora           | 24      | July , 2017(tentative)
 Fedora           | 25      | One month after fedora 27 release
+OpenSUSE         |Leap 42.1| May 16, 2017
+OpenSUSE         |Leap 42.2| Q2 2018
 
 - Dates for RedHat - https://access.redhat.com/support/policy/updates/errata/#Life_Cycle_Dates
 - Dates for Ubuntu - https://www.ubuntu.com/info/release-end-of-life
 - Dates for Debian - https://wiki.debian.org/DebianReleases#Production_Releases
 - Dates for Fedora - Fedora maintains Release X for one month after release of X+1. Refer Fedora [LifeCycle](https://fedoraproject.org/wiki/Fedora_Release_Life_Cycle). Refer [here](https://fedoraproject.org/wiki/Releases/26/Schedule) Fedora 26 release schedule
+- Dates for OpenSUSE - https://en.opensuse.org/Lifetime
 
 ### SCM Tool support
 
