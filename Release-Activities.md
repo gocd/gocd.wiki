@@ -36,6 +36,7 @@ These are the release activities to be performed when releasing Go.
 
 - [ ] Tag version in repository
 - [ ] Create a github release
+- [ ] Create a new milestone for next relase and set the due date.
 - [ ] Update `build.gradle` file to next revision
 - [ ] update go-plugins pom.xml - https://github.com/gocd/go-plugins/blob/master/pom.xml
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
