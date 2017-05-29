@@ -29,6 +29,9 @@ These are the release activities to be performed when releasing Go.
 - [ ] amazon AMIs
   - [ ] server AMIs
   - [ ] demo AMI
+- [ ] chocolatey
+  - [ ] GoCD agent installer
+  - [ ] GoCD server installer
 
 ## Publicize
 
