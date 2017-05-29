@@ -4,6 +4,7 @@ These are the release activities to be performed when releasing Go.
 
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
+- [ ] Review issues of this milestone, close those fixed and tested. Move those yet to be fixed
 
 ## Sanity Testing
 - [ ] On supported browsers
@@ -20,17 +21,25 @@ These are the release activities to be performed when releasing Go.
   - [ ] api.go.cd
   - [ ] plugin-api.go.cd
 
+## Cloud images and installers
+
+- [ ] Docker
+  - [ ] server images
+  - [ ] agent images
+- [ ] amazon AMIs
+  - [ ] server AMIs
+  - [ ] demo AMI
+
 ## Publicize
 
 - [ ] Send mail to Google groups - {go-cd,go-cd-dev}@googlegroups.com.
-- [ ] Send tweets. - Jen and Ken
+- [ ] Send tweets - Jen and Ken
 
 ## Commercial stuff
 
 - [ ] Bump versions for BC and PG jars.
 - [ ] Push BC and PG documentation to thoughtworks.com, if required.
-- [ ] Push BC and PG jars to the download server (send over link to the relevant people).
-
+- [ ] Push BC and PG jars to the extensions all
 
 ## Post release
 
@@ -41,4 +50,4 @@ These are the release activities to be performed when releasing Go.
 - [ ] update go-plugins pom.xml - https://github.com/gocd/go-plugins/blob/master/pom.xml
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
 - [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd and go05
-- [ ] Update docker instances
+- [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/go-plugins need a new version to be released
