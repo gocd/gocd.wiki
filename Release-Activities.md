@@ -42,7 +42,7 @@ These are the release activities to be performed when releasing Go.
 
 - [ ] Bump versions for BC and PG jars.
 - [ ] Push BC and PG documentation to thoughtworks.com, if required.
-- [ ] Push BC and PG jars to the extensions all
+- [ ] Push BC and PG jars to the extensions app
 
 ## Post release
 
