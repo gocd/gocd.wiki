@@ -34,3 +34,4 @@ Tool       | Minimum Version | Why
 Git        | 1.7.1           | Version supported on RHEL 6. Debian 7 ships with [1.7.10](https://packages.debian.org/wheezy/git), upgradable to [1.9.1](https://packages.debian.org/wheezy-backports/git) via `wheezy-backports`
 Mercurial  | 2.2.2           | Supported on RHEL via ruby `rpmforge-extras`. Debian 7 ships with [2.2.2](https://packages.debian.org/wheezy/mercurial), upgradable to [3.1.2](https://packages.debian.org/wheezy-backports/mercurial) via `wheezy-backports`
 Subversion | 1.6.11          | Version supported on RHEL 6. Debian 7 ships with [1.6.17](https://packages.debian.org/wheezy/subversion, upgradable to [1.8.10](https://packages.debian.org/wheezy-backports/subversion) via `wheezy-backports`
+TFS        | TFS SDK 14.0.3  | TFS 2012, 2013, 2015 and Visual Studio Team Services supported by go
