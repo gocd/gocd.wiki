@@ -8,15 +8,14 @@ This table does not list what GoCD supports.
 
 Operating System | Version | Upstream EOL Date
 -----------------|---------|------------------
-RHEL/CentOS      | 5       | March 31, 2017
 RHEL/CentOS      | 6       | November 30, 2020
 RHEL/CentOS      | 7       | June 30, 2024
-Ubuntu LTS       | 12.04   | April 30, 2017
+Ubuntu LTS       | 12.04   | April 30, 2017 (EOL, not supported by GoCD)
 Ubuntu LTS       | 14.04   | April 30, 2019
 Ubuntu LTS       | 16.04   | April 30, 2021
-Debian           | 7.0     | April 26, 2016
-Debian           | 8.0     | June 6, 2018
-Fedora           | 24      | July , 2017(tentative)
+Debian           | 7.0     | May 31, 2018
+Debian           | 8.0     | May, 2020
+Fedora           | 24      | August 08, 2017 (EOL, not supported by GoCD)
 Fedora           | 25      | One month after fedora 27 release
 OpenSUSE         |Leap 42.1| May 16, 2017
 OpenSUSE         |Leap 42.2| Q2 2018
@@ -31,7 +30,7 @@ OpenSUSE         |Leap 42.2| Q2 2018
 
 Tool       | Minimum Version | Why
 -----------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Git        | 1.7.1           | Version supported on RHEL 6. Debian 7 ships with [1.7.10](https://packages.debian.org/wheezy/git), upgradable to [1.9.1](https://packages.debian.org/wheezy-backports/git) via `wheezy-backports`
+Git        | 1.9.x           | Version supported on RHEL 6. Debian 7 ships with [1.7.10](https://packages.debian.org/wheezy/git), upgradable to [1.9.1](https://packages.debian.org/wheezy-backports/git) via `wheezy-backports`.
 Mercurial  | 2.2.2           | Supported on RHEL via ruby `rpmforge-extras`. Debian 7 ships with [2.2.2](https://packages.debian.org/wheezy/mercurial), upgradable to [3.1.2](https://packages.debian.org/wheezy-backports/mercurial) via `wheezy-backports`
 Subversion | 1.6.11          | Version supported on RHEL 6. Debian 7 ships with [1.6.17](https://packages.debian.org/wheezy/subversion, upgradable to [1.8.10](https://packages.debian.org/wheezy-backports/subversion) via `wheezy-backports`
 TFS        | TFS SDK 14.0.3  | TFS 2012, 2013, 2015 and Visual Studio Team Services supported by go
