@@ -52,6 +52,6 @@ These are the release activities to be performed when releasing Go.
 - [ ] Update `build.gradle` file to next revision
 - [ ] update go-plugins pom.xml - https://github.com/gocd/go-plugins/blob/master/pom.xml
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
-- [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd and go05
+- [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd.
 - [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/go-plugins need a new version to be released
-- [ ] Update full description on all relevant dockerhub repos in gocd organization - Manual.
+- [ ] Update full description on all relevant dockerhub repos in gocd organization.
