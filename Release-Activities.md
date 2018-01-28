@@ -15,13 +15,15 @@ These are the release activities to be performed when releasing Go.
 ## Website and Docs
 
 - [ ] Create/update release notes on http://www.go.cd/releases/.
+**bump-version pipeline**
 - [ ] Update various doc sites's `/current` and create a release branch
   - [ ] docs.go.cd
   - [ ] developer.go.cd
   - [ ] api.go.cd
   - [ ] plugin-api.go.cd
 
-## Cloud images and installers
+## Cloud images and installers 
+**trigger with options - publish-cloud-based-artifacts**
 
 - [ ] Docker
   - [ ] server images
@@ -46,12 +48,15 @@ These are the release activities to be performed when releasing Go.
 
 ## Post release
 
+**post-release-github-activities pipeline for the first two tasks**
 - [ ] Tag version in repository
 - [ ] Create a github release
+
 - [ ] Create a new milestone for next relase and set the due date.
 - [ ] Update `build.gradle` file to next revision
 - [ ] update go-plugins pom.xml - https://github.com/gocd/go-plugins/blob/master/pom.xml
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
-- [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd.
+- [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd 
+- [ ] Update `PREVIOUS_VERSION` to be the version just released in the cruise-config.xml file on build.go.cd
 - [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/go-plugins need a new version to be released
-- [ ] Update full description on all relevant dockerhub repos in gocd organization.
+- [ ] Update full description on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
