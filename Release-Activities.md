@@ -38,7 +38,6 @@ These are the release activities to be performed when releasing Go.
 ## Publicize
 
 - [ ] Send mail to Google groups - {go-cd,go-cd-dev}@googlegroups.com.
-- [ ] Send tweets - Jen and Ken
 
 ## Commercial stuff
 
