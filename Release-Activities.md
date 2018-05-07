@@ -48,9 +48,9 @@ These are the release activities to be performed when releasing Go.
 ## Post release
 
 **post-release-github-activities pipeline for the first two tasks**
+
 - [ ] Tag version in repository
 - [ ] Create a github release
-
 - [ ] Create a new milestone for next relase and set the due date.
 - [ ] Update `build.gradle` file to next revision
 - [ ] update go-plugins pom.xml - https://github.com/gocd/go-plugins/blob/master/pom.xml
