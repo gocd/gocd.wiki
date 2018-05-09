@@ -15,7 +15,10 @@ These are the release activities to be performed when releasing Go.
 ## Website and Docs
 
 - [ ] Create/update release notes on http://www.go.cd/releases/.
-- [ ] Update various doc sites's `/current` and create a release branch. Hint: use **bump-version pipeline**
+- [ ] Update various doc sites's `/current` and create a release branch. 
+
+This is done by **bump-version pipeline** automatically. Please check if the versions have been bumped.
+
   - [ ] docs.go.cd
   - [ ] developer.go.cd
   - [ ] api.go.cd
