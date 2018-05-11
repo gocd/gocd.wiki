@@ -9,6 +9,10 @@ These are the release activities to be performed when releasing Go.
 ## Sanity Testing
 - [ ] On supported browsers
 
+## Publish GoCD. Hint **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, amis, docker, chocolatey etc.
+
+- [ ] PublishStableRelease
+
 ## API
 - [ ] Check new plugin-api.jar and update plugin java docs.
 
