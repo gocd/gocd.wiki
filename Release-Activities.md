@@ -27,6 +27,7 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
   - [ ] developer.go.cd
   - [ ] api.go.cd
   - [ ] plugin-api.go.cd
+  - [ ] add release version in https://github.com/gocd/docs.go.cd/blob/master/build.gocd.groovy#L82
 
 ## Cloud images and installers 
 **trigger with options - publish-cloud-based-artifacts**
