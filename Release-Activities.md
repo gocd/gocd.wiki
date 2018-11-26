@@ -61,7 +61,7 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
 - [ ] Create a github release
 - [ ] Create a new milestone for next relase and set the due date.
 - [ ] Update `build.gradle` file to next revision
-- [ ] update go-plugins pom.xml - https://github.com/gocd/go-plugins/blob/master/pom.xml
+- [ ] update go-plugins build.gradle - https://github.com/gocd/go-plugins/blob/master/build.gradle
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones)
 - [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd 
 - [ ] Update `PREVIOUS_VERSION` to be the version just released in the cruise-config.xml file on build.go.cd
