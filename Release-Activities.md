@@ -67,4 +67,5 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
 - [ ] Update `PREVIOUS_VERSION` to be the version just released in the cruise-config.xml file on build.go.cd
 - [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/go-plugins need a new version to be released
 - [ ] Update full description on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
-- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version. 
+- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version.
+      Trigger `upgrade-helm-chart-version` pipeline with options and specify `GOCD_CURRENT_VERSION` (the previous version of GoCD) and `GOCD_VERSION_TO_RELEASE` (the new version to deploy).
