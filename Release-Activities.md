@@ -2,6 +2,8 @@
 
 These are the release activities to be performed when releasing Go. 
 
+These are the release activities to be performed when releasing GoCD. 
+
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
 - [ ] Review issues of this milestone, close those fixed and tested. Move those yet to be fixed
@@ -10,7 +12,9 @@ These are the release activities to be performed when releasing Go.
 - [ ] On supported browsers
 
 ## Publish GoCD.
+(**NOTE:** Publishing stable release will draft a github release, resulting in sending an email about the github-release to the community who are watching/subscribed to [gocd/gocd](https://github.com/gocd/gocd). Hence we should make sure that the current release notes are available at www.gocd.org/releases before drafting a release.)
 
+- [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. 
 - [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, amis, docker, chocolatey etc.
 
 ## API
@@ -18,7 +22,6 @@ These are the release activities to be performed when releasing Go.
 
 ## Website and Docs
 
-- [ ] Create/update release notes on http://www.go.cd/releases/.
 - [ ] Update various doc sites's `/current` and create a release branch. 
 
 This is done by **bump-version pipeline** automatically. Please check if the versions have been bumped.
@@ -43,15 +46,21 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
   - [ ] GoCD agent installer
   - [ ] GoCD server installer
 
-## Publicize
-
-- [ ] Send mail to Google groups - {go-cd,go-cd-dev}@googlegroups.com.
+## Helm Chart
+- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version.
+  **NOTE:**  Trigger `upgrade-helm-chart-version` pipeline with options and specify `GOCD_CURRENT_VERSION` (the previous version of GoCD) and `GOCD_VERSION_TO_RELEASE` (the new version to deploy).
+ 
 
 ## Commercial stuff
 
 - [ ] Bump versions for BC and PG jars.
 - [ ] Push BC and PG documentation to thoughtworks.com, if required.
 - [ ] Push BC and PG jars to the extensions app
+
+
+
+## Publicize (Last activity in the release)
+- [ ] Send mail to Google groups - {go-cd,go-cd-dev}@googlegroups.com.
 
 ## Post release
 
@@ -67,5 +76,3 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
 - [ ] Update `PREVIOUS_VERSION` to be the version just released in the cruise-config.xml file on build.go.cd
 - [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/go-plugins need a new version to be released
 - [ ] Update full description on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
-- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version.
-      Trigger `upgrade-helm-chart-version` pipeline with options and specify `GOCD_CURRENT_VERSION` (the previous version of GoCD) and `GOCD_VERSION_TO_RELEASE` (the new version to deploy).
