@@ -68,7 +68,13 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
 
 - [ ] Tag version in repository
 - [ ] Create a github release
-- [ ] Create a new milestone and project for next release and set the due date.
+- [ ] Create a new milestone and set the due date.
+- [ ] Create a new project wall for next release:
+  1. Go to: https://github.com/gocd/gocd/projects/new
+  2. Set the `Project board name` to the next GoCD release version.
+  3. Set `Basic Kanban` as the project template.
+  4. Hit `Create Project`.
+  5. Upon project creation: Create a new column for `QA Done`
 - [ ] Update `build.gradle` file to next revision
 - [ ] update go-plugins build.gradle - https://github.com/gocd/go-plugins/blob/master/build.gradle
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones) and [project](https://github.com/gocd/gocd/projects)
