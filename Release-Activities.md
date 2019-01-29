@@ -34,6 +34,8 @@ This is done by **bump_up_docs_version**. Trigger `bump_up_docs_version` pipelin
   - [ ] add release version in https://github.com/gocd/docs.go.cd/blob/master/build.gocd.groovy#L82
       - **Note:** *_Must automate this step_*
 
+**NOTE:** Please verify whether versions are bumped up on all the websites and pipelines for the same are created on build.gocd.org
+
 ## Cloud images and installers 
 **NOTE**: Trigger pipeline `publish-cloud-based-artifacts` with options, specifying `version` and `revision` environment variables and in materials pick appropriate instance of `publishStableRelease`.
 
