@@ -16,6 +16,7 @@ These are the release activities to be performed when releasing GoCD.
 
 - [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. 
 - [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, amis, docker, chocolatey etc.
+    **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
 
 ## API
 - [ ] Check new plugin-api.jar and update plugin java docs.
