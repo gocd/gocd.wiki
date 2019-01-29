@@ -25,7 +25,7 @@ These are the release activities to be performed when releasing GoCD.
 
 - [ ] Update various doc sites's `/current` and create a release branch. 
 
-This is done by **bump-version pipeline** automatically. Please check if the versions have been bumped.
+This is done by **bump_up_docs_version**. Trigger `bump_up_docs_version` pipeline with options and specify `NEXT_VERSION` and `PREVIOUS_VERSION` environment variables.
 
   - [ ] docs.go.cd
   - [ ] developer.go.cd
