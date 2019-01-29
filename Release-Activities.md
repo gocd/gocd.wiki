@@ -35,8 +35,7 @@ This is done by **bump-version pipeline** automatically. Please check if the ver
       - **Note:** *_Must automate this step_*
 
 ## Cloud images and installers 
-**NOTE**: Trigger pipeline `publish-cloud-based-artifacts` with options, specifying `version` and `revision` environment variables.
-Eg: `version`: `18.12.0` and `revision`: `8222`
+**NOTE**: Trigger pipeline `publish-cloud-based-artifacts` with options, specifying `version` and `revision` environment variables and in materials pick appropriate instance of `publishStableRelease`.
 
 - [ ] Docker
   - [ ] server images
