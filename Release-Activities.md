@@ -5,7 +5,8 @@ These are the release activities to be performed when releasing Go.
 These are the release activities to be performed when releasing GoCD. 
 
 ## Pre-Release
-- [ ] Notify Louda (lpena@thoughtworks.com) of the upcoming release.
+- [ ] Notify Louda (lpena@thoughtworks.com) of the upcoming release.  
+      This needs to be done at least a day or two before the release. We need to draft a release email.
 
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
