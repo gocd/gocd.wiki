@@ -51,9 +51,8 @@ These are the release activities to be performed when releasing GoCD.
   - [ ] GoCD server installer
 
 ## Helm Chart
-- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version.
-  **NOTE:**  Trigger `upgrade-helm-chart-version` pipeline with options and specify `GOCD_CURRENT_VERSION` (the previous version of GoCD) and `GOCD_VERSION_TO_RELEASE` (the new version to deploy).
- 
+- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version. Done by `upgrade-helm-chart-version` pipeline.
+
 
 ## Commercial stuff
 
