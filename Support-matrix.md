@@ -36,3 +36,5 @@ Subversion | 1.6.11          | Version supported on RHEL 6. Debian 7 ships with 
 TFS        | TFS SDK 14.0.3  | TFS 2012, 2013, 2015 and Visual Studio Team Services supported by go
 
 List of Mercurial release versions on various distros available [here](https://www.mercurial-scm.org/wiki/Download)
+
+List of SVN releases available [here](https://en.wikipedia.org/wiki/Apache_Subversion#History). SVN [release planning](https://subversion.apache.org/roadmap.html#release-planning)
