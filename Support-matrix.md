@@ -35,10 +35,7 @@ Mercurial  | 2.2.2           | Supported on RHEL via ruby `rpmforge-extras`. Deb
 Subversion | 1.6.11          | Version supported on RHEL 6. Debian 7 ships with [1.6.17](https://packages.debian.org/wheezy/subversion, upgradable to [1.8.10](https://packages.debian.org/wheezy-backports/subversion) via `wheezy-backports`
 TFS        | TFS SDK 14.0.3  | TFS 2012, 2013, 2015 and Visual Studio Team Services supported by go
 
-List of Mercurial release versions on various distros available [here](https://www.mercurial-scm.org/wiki/Download) (~1 release per month)
-
-List of SVN releases available [here](https://en.wikipedia.org/wiki/Apache_Subversion#History). SVN [release planning](https://subversion.apache.org/roadmap.html#release-planning) (6-month release cycle)
-
-List of Perforce releases available [here](https://www.perforce.com/products/helix-core/whats-new-helix-core) (~2 releases every year)
-
-List of TFS releases available [here](https://en.wikipedia.org/wiki/Team_Foundation_Server#History) (~1 major release every year)
+- List of Mercurial release versions on various distros available [here](https://www.mercurial-scm.org/wiki/Download) (~1 release per month)
+- List of SVN releases available [here](https://en.wikipedia.org/wiki/Apache_Subversion#History). SVN [release planning](https://subversion.apache.org/roadmap.html#release-planning) (6-month release cycle)
+- List of Perforce releases available [here](https://www.perforce.com/products/helix-core/whats-new-helix-core) (~2 releases every year)
+- List of TFS releases available [here](https://en.wikipedia.org/wiki/Team_Foundation_Server#History) (~1 major release every year)
