@@ -40,3 +40,5 @@ List of Mercurial release versions on various distros available [here](https://w
 List of SVN releases available [here](https://en.wikipedia.org/wiki/Apache_Subversion#History). SVN [release planning](https://subversion.apache.org/roadmap.html#release-planning) (6-month release cycle)
 
 List of Perforce releases available [here](https://www.perforce.com/products/helix-core/whats-new-helix-core) (~2 releases every year)
+
+List of TFS releases available [here](https://en.wikipedia.org/wiki/Team_Foundation_Server#History) (~1 major release every year)
