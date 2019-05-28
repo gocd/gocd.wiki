@@ -32,8 +32,7 @@ These are the release activities to be performed when releasing GoCD.
   - [ ] developer.go.cd
   - [ ] api.go.cd
   - [ ] plugin-api.go.cd
-  - [ ] add release version in https://github.com/gocd/docs.go.cd/blob/master/build.gocd.groovy#L82
-      - **Note:** *_Must automate this step_*
+  - [ ] verify the current release was added in https://github.com/gocd/docs.go.cd/blob/master/build.gocd.groovy#L3
 
 **NOTE:** Please verify whether versions are bumped up on all the websites and pipelines for the same are created on build.gocd.org
 
