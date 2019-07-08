@@ -23,7 +23,7 @@ These are the release activities to be performed when releasing GoCD.
     **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
 
 ## API
-- [ ] Check new plugin-api.jar and update plugin java docs.
+- [ ] Check new plugin-api.jar and update plugin java docs. (Trigger the `upload-to-maven` pipeline)
 
 ## Website and Docs
 
