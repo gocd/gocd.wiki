@@ -27,6 +27,9 @@ These are the release activities to be performed when releasing GoCD.
 
 ## Website and Docs
 
+- [ ] Update changelog on:
+   - [ ] api.gocd.org
+   - [ ] plugin-api.gocd.org
 - [ ] Update various doc sites's `/current` and create a release branch. (This is done by **bump_up_docs_version**. Automatically triggered after publish stable release.)
   - [ ] docs.go.cd
   - [ ] developer.go.cd
