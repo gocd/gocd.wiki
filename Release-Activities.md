@@ -1,11 +1,9 @@
 **WARNING**: Use this page as a "template", create a new issue with the contents of this page and do not alter this unless you're adding/removing item(s).
 
-These are the release activities to be performed when releasing Go. 
-
-These are the release activities to be performed when releasing GoCD. 
+These are the release activities to be performed when releasing Go or GoCD. 
 
 ## Pre-Release
-- [ ] Notify Louda (lpena@thoughtworks.com) of the upcoming release.  
+- [ ] Notify Louda of the upcoming release.  
       This needs to be done at least a day or two before the release. We need to draft a release email.
 
 ## Review
@@ -23,14 +21,14 @@ These are the release activities to be performed when releasing GoCD.
     **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
 
 ## API
-- [ ] Check new plugin-api.jar and update plugin java docs. (Trigger the `upload-to-maven` pipeline)
+- [ ] Check new plugin-api.jar and update plugin java docs. (taken care by `upload-to-maven` pipeline)
 
 ## Website and Docs
 
 - [ ] Update changelog on:
    - [ ] api.gocd.org
    - [ ] plugin-api.gocd.org
-- [ ] Update various doc sites's `/current` and create a release branch. (This is done by **bump_up_docs_version**. Automatically triggered after publish stable release.)
+- [ ] Verify that the various doc sites's `/current` are updated and a release branch was created. (This is done by **bump_up_docs_version**. Automatically triggered after publish stable release.)
   - [ ] docs.go.cd
   - [ ] developer.go.cd
   - [ ] api.go.cd
@@ -40,7 +38,7 @@ These are the release activities to be performed when releasing GoCD.
 **NOTE:** Please verify whether versions are bumped up on all the websites and pipelines for the same are created on build.gocd.org
 
 ## Cloud images and installers 
-**NOTE**: Trigger pipeline `publish-cloud-based-artifacts` with options, specifying `version` and `revision` environment variables and in materials pick appropriate instance of `publishStableRelease`.
+**NOTE**: Pipeline `publish-cloud-based-artifacts` creates and uploads the following.
 
 - [ ] Docker
   - [ ] server images
@@ -53,7 +51,7 @@ These are the release activities to be performed when releasing GoCD.
   - [ ] GoCD server installer
 
 ## Helm Chart
-- [ ] Send a PR to https://github.com/kubernetes/charts to bump up the app version. Done by `upgrade-helm-chart-version` pipeline.
+- [ ] Approve the PR (to update the helm) to https://github.com/kubernetes/charts to bump up the app version created via `upgrade-helm-chart-version` pipeline.
 
 
 ## Commercial stuff
@@ -69,10 +67,14 @@ These are the release activities to be performed when releasing GoCD.
 
 ## Post release
 
+### Verify
 **post-release-github-activities pipeline for the first two tasks**
+- [ ] A tag was created as `v<version>` in repository
+- [ ] A github release was created
+- [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
 
-- [ ] Tag version in repository
-- [ ] Create a github release
+### Next steps
+
 - [ ] Create a new milestone and set the due date.
 - [ ] Create a new project wall for next release:
   1. Go to: https://github.com/gocd/gocd/projects/new
@@ -83,6 +85,5 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Update `build.gradle` file to next revision
 - [ ] update go-plugins build.gradle - https://github.com/gocd/go-plugins/blob/master/build.gradle
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones) and [project](https://github.com/gocd/gocd/projects)
-- [ ] Update all `GO_VERSION` in cruise-config.xml file on build.go.cd 
+- [ ] Update all `GO_VERSION` in environmental variables (leave parameters as is) in cruise-config.xml file on build.go.cd 
 - [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/gocd need a new version to be released
-- [ ] Update full description on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
