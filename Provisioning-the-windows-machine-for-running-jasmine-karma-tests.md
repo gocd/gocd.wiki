@@ -52,4 +52,9 @@
     Invoke-WebRequest -Uri $url -OutFile C:\go-agent-setup.exe
     C:\go-agent-setup.exe /S /START_AGENT=NO /SERVERURL=``https://build.gocd.org/go`` /D=C:\go
     ```
-    
+
+9. Run the gocd agent:
+
+    ```powershell
+    C:\go\bin\go-agent.bat
+    ```
