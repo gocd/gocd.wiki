@@ -1,5 +1,7 @@
 # Provisioning the windows machine for running jasmine/karma tests
 
+When running these commands, ensure that you run powershell as an administrator user.
+
 1. Disable windows defender:
 
     ```powershell
