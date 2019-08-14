@@ -46,7 +46,27 @@ When running these commands, ensure that you run powershell as an administrator 
     Set-ExecutionPolicy Unrestricted -Force
     ```
 
-8. Install and configure gocd agent
+8. Enable auto-logon on windows, so the currently logged in user automatically logs in on boot:
+
+    ```powershell
+    $RegPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon"
+    $DefaultUsername = "your username"
+    $DefaultPassword = "your password"
+    Set-ItemProperty $RegPath "AutoAdminLogon" -Value "1" -type String
+    Set-ItemProperty $RegPath "DefaultUsername" -Value "$DefaultUsername" -type String
+    Set-ItemProperty $RegPath "DefaultPassword" -Value "$DefaultPassword" -type String
+    ```
+
+9. Create a startup link for the gocd agent, so it can startup up on (auto) login:
+
+    ```powershell
+    $WshShell = New-Object -ComObject WScript.Shell
+    $objShortCut = $WshShell.CreateShortcut($env:USERPROFILE + "\Start Menu\Programs\Startup" + "\go-agent.lnk")
+    $objShortCut.TargetPath = "C:\go\bin\go-agent.bat"
+    $objShortCut.Save()
+    ```
+
+10. Install and configure gocd agent
 
     ```powershell
     $progressPreference = 'silentlyContinue'    # Subsequent calls do not display progress bars
@@ -55,7 +75,7 @@ When running these commands, ensure that you run powershell as an administrator 
     C:\go-agent-setup.exe /S /START_AGENT=NO /SERVERURL=``https://build.gocd.org/go`` /D=C:\go
     ```
 
-9. Run the gocd agent:
+11. Run the gocd agent:
 
     ```powershell
     C:\go\bin\go-agent.bat
