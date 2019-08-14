@@ -75,8 +75,20 @@ When running these commands, ensure that you run powershell as an administrator 
     C:\go-agent-setup.exe /S /START_AGENT=NO /SERVERURL=``https://build.gocd.org/go`` /D=C:\go
     ```
 
-11. Run the gocd agent:
+11. Change the running GoCD Agent Windows service to `Manual` so that it doesn't start upon a restart. Also, stop it if it is running.
+
+12. Start Internet Explorer:
+
+    ```
+    iexplore.exe
+    ```
+
+    Once it starts it'll show a prompt saying something like "Use recommended security settings" that you'll need to accept manually.
+
+13. Run the gocd agent:
 
     ```powershell
     C:\go\bin\go-agent.bat
     ```
+
+14. Once the job runs, you might get a prompt from Windows Defender which you will need to accept manually.
