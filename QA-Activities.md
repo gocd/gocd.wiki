@@ -1,6 +1,6 @@
 List of activities to be done before a release to call it QA Done,
 
-Ensure test pipelines are run for the last commit on the gocd/gocd repo master branch,
+Ensure test pipelines are passed for the last commit on the gocd/gocd repo master branch,
 
 - [ ] smoke
 - [ ] smoke-on-cloud
