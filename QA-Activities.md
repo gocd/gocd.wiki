@@ -27,4 +27,12 @@ Manual activities:
   - [ ] Specifically IE Edge 14 to latest(depends on the GoCD supported browsers)
   - [ ] All other supported browsers(regression takes care of firefox, basic test on other supported browsers will help)
 
+- [ ] New/Improved features and Bug Fixes testing
+  - [ ] New/Improved features to be tested manually.
+  - [ ] Identify scenarios to be automated and add to regression suite.
+  - [ ] Project wall comes handy to help in planning these tests
+
+- [ ] Exploratory testing
+
+
 
