@@ -1,94 +1,78 @@
 # Provisioning the windows machine for running jasmine/karma tests
 
-When running these commands, ensure that you run powershell as an administrator user.
+## 1. Provision a VM instance
 
-1. Disable windows defender:
+Use Windows 10 (and not Server 2019 Datacenter); MS Edge (EdgeHTML/Chakra) only runs on Windows 10. Haven't looked at install Chromium-based Edge.
 
-    ```powershell
-    Set-MpPreference -DisableRealtimeMonitoring $true
-    ```
+The standard VM size and such will work just fine. Resource group: `build-gocd`, region: `East US`.
 
-2. Install chocolatey
+Set the following user creds:
 
-    ```powershell
-    Set-ExecutionPolicy Bypass -Scope Process -Force
-    iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
-    ```
+* User: `go`
+* Password: _&lt;See 1Password for the password&gt;_
 
-3. Restart your terminal to ensure chocolatey is on path
+## 2. Install Chocolatey
 
-4. Run the following commands to install all dependencies
+Run this in a PowerShell session as the administrator:
 
-    ```powershell
-    choco install conemu git firefox googlechrome adoptopenjdk vscode -y
-    choco install nodejs-lts --version 8.16.0 -y
-    choco install yarn -y
-    ```
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+```
 
-5. Restart your terminal to ensure all previous binaries are on path, then run:
+## 3. Packages
 
-    ```powershell
-    # for native nodejs dependencies
-    npm install --global --production windows-build-tools
-    # setup correct file endings when checking out code
-    git config --global core.autocrlf false
-    ```
+**Restart your PowerShell administrative session to ensure `choco` is on your `PATH`**
 
-6. Run the following to configure IE Edge for use by selenium:
+```powershell
+choco install -y git --params "/GitAndUnixToolsOnPath /NoAutoCrlf"
 
-    ```powershell
-    iex ((new-object net.webclient).DownloadString('https://gist.githubusercontent.com/ketan/7799069e3b2887f713f11830d1fff5f7/raw/selenium-ie.ps1'))
-    ```
+# JDK 11, because Gradle 5 can't use JDK 13+
+choco install -y nodejs ruby openjdk11 selenium-gecko-driver firefox
 
-7. Set execution policy to allow executing all scripts:
+npm install -g yarn
 
-    ```powershell
-    Set-ExecutionPolicy Unrestricted -Force
-    ```
+# karma-edge-launcher needs to run PowerShell scripts
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
+```
 
-8. Enable auto-logon on windows, so the currently logged in user automatically logs in on boot:
+## 4. Install the GoCD Agent
 
-    ```powershell
-    $RegPath = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon"
-    $DefaultUsername = "your username"
-    $DefaultPassword = "your password"
-    Set-ItemProperty $RegPath "AutoAdminLogon" -Value "1" -type String
-    Set-ItemProperty $RegPath "DefaultUsername" -Value "$DefaultUsername" -type String
-    Set-ItemProperty $RegPath "DefaultPassword" -Value "$DefaultPassword" -type String
-    ```
+Download the Windows agent from the [downloads page](https://gocd.org/download/#windows).
 
-9. Create a startup link for the gocd agent, so it can startup up on (auto) login:
+#### Run the installer in an administrative command prompt:
+
+```batch
+go-agent-${version}-setup.exe /S /START_AGENT=NO /SERVERURL="https://build.gocd.org/go" /D=C:\go
+```
+
+#### Disable the GoCD Agent service (the service will start up the agent as the SYSTEM user, which is very problematic).
+
+```powershell
+Set-Service "Go Agent" -StartupType Disabled
+```
+
+#### Create a shortcut to launch the agent on startup. This can be done in one of two ways:
+
+1. Manually: Open the startup folder by running (i.e., Win+R) `shell:startup` and manually creating a shortcut to `C:\go\bin\go-agent.bat`.
+2. Command line: In the PowerShell session:
 
     ```powershell
     $WshShell = New-Object -ComObject WScript.Shell
-    $objShortCut = $WshShell.CreateShortcut($env:USERPROFILE + "\Start Menu\Programs\Startup" + "\go-agent.lnk")
+    $objShortCut = $WshShell.CreateShortcut($env:USERPROFILE + "\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup" + "\go-agent.lnk")
     $objShortCut.TargetPath = "C:\go\bin\go-agent.bat"
     $objShortCut.Save()
     ```
 
-10. Install and configure gocd agent
+#### Run the `go-agent` script to start the agent process in the current session
 
-    ```powershell
-    $progressPreference = 'silentlyContinue'    # Subsequent calls do not display progress bars
-    $url = "https://download.gocd.org/binaries/19.7.0-9567/win/go-agent-19.7.0-9567-jre-64bit-setup.exe"
-    Invoke-WebRequest -Uri $url -OutFile C:\go-agent-setup.exe
-    C:\go-agent-setup.exe /S /START_AGENT=NO /SERVERURL=``https://build.gocd.org/go`` /D=C:\go
-    ```
+Just run (Win+R): `C:\go\bin\go-agent.bat`.
 
-11. Change the running GoCD Agent Windows service to `Manual` so that it doesn't start upon a restart. Also, stop it if it is running.
+## 5. Windows Defender
 
-12. Start Internet Explorer:
+**Exclude the agent directory from Windows defender to prevent constant scanning during builds. Alternatively, disable defender entirely: `Set-MpPreference -DisableRealtimeMonitoring $true`.**
 
-    ```
-    iexplore.exe
-    ```
+```powershell
+Add-MpPreference -ExclusionPath "C:\go"
+```
 
-    Once it starts it'll show a prompt saying something like "Use recommended security settings" that you'll need to accept manually.
-
-13. Run the gocd agent:
-
-    ```powershell
-    C:\go\bin\go-agent.bat
-    ```
-
-14. Once the job runs, you might get a prompt from Windows Defender which you will need to accept manually.
+**NOTE: During the first job run, you may get a Windows Defender prompt to allow inbound port access from Java and/or Node. Allow this.**
