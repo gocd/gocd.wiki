@@ -11,6 +11,8 @@ Set the following user creds:
 * User: `go`
 * Password: _&lt;See 1Password for the password&gt;_
 
+**Update 1Password with the new public IP address of the VM so folks can connect to it as necessary.**
+
 ## 2. Install Chocolatey
 
 Run this in a PowerShell session as the administrator:
