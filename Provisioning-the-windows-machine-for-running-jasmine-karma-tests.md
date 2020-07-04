@@ -32,9 +32,6 @@ choco install -y git --params "/GitAndUnixToolsOnPath /NoAutoCrlf"
 choco install -y nodejs ruby openjdk11 selenium-gecko-driver firefox
 
 npm install -g yarn
-
-# karma-edge-launcher needs to run PowerShell scripts
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
 ```
 
 ## 4. Install the GoCD Agent
@@ -69,7 +66,14 @@ Set-Service "Go Agent" -StartupType Disabled
 
 Just run (Win+R): `C:\go\bin\go-agent.bat`.
 
-## 5. Windows Defender
+## 5. Relax Security Policies to Allow Builds to Succeed
+
+#### Allow PowerShell scripts to execute
+
+```powershell
+# karma-edge-launcher (maybe others too) needs to run PowerShell scripts
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
+```
 
 **Exclude the agent directory from Windows defender to prevent constant scanning during builds. Alternatively, disable defender entirely: `Set-MpPreference -DisableRealtimeMonitoring $true`.**
 
