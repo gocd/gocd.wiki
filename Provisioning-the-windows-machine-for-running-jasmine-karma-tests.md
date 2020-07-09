@@ -29,9 +29,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManage
 choco install -y git --params "/GitAndUnixToolsOnPath /NoAutoCrlf"
 
 # JDK 11, because Gradle 5 can't use JDK 13+
-choco install -y nodejs ruby openjdk11 selenium-gecko-driver firefox
-
-npm install -g yarn
+choco install -y nodejs yarn ruby openjdk11 selenium-gecko-driver firefox
 ```
 
 ## 4. Install the GoCD Agent
