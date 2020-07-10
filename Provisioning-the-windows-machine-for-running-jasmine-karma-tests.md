@@ -79,4 +79,9 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope LocalMachine
 Add-MpPreference -ExclusionPath "C:\go"
 ```
 
+Alternatively, you can just disable defender altogether:
+
+```powershell
+Set-MpPreference -DisableRealtimeMonitoring $true
+```
 **NOTE: During the first job run, you may get a Windows Defender prompt to allow inbound port access from Java and/or Node. Allow this.**
