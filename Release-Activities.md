@@ -43,9 +43,6 @@ These are the release activities to be performed when releasing Go or GoCD.
 - [ ] Docker
   - [ ] server images
   - [ ] agent images
-- [ ] amazon AMIs
-  - [ ] server AMIs
-  - [ ] demo AMI
 - [ ] chocolatey
   - [ ] GoCD agent installer
   - [ ] GoCD server installer
