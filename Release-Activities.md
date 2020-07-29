@@ -2,24 +2,21 @@
 
 These are the release activities to be performed when releasing Go or GoCD. 
 
-## Pre-Release
-- [ ] Notify Louda of the upcoming release.  
-      This needs to be done at least a day or two before the release. We need to draft a release email.
-
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
 - [ ] Review issues of this milestone, close those fixed and tested. Move those yet to be fixed
 
 ## Sanity Testing
 - [ ] On supported browsers
+- [ ] Make sure the test drive package works (starts up, registers an agent, and can build a pipeline).
 
 ## Publish GoCD.
-(**NOTE:** Publishing stable release will draft a github release, resulting in sending an email about the github-release to the community who are watching/subscribed to [gocd/gocd](https://github.com/gocd/gocd). Hence we should make sure that the current release notes are available at www.gocd.org/releases before drafting a release.)
+(**NOTE:** Publishing stable release will draft a GitHub release, resulting in sending an email about the GitHub release to the community who are watching/subscribed to [gocd/gocd](https://github.com/gocd/gocd). Hence we should make sure that the current release notes are available at www.gocd.org/releases before drafting a release.)
 
 - [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. 
-- [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, amis, docker, chocolatey etc.
+- [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, AMIs, Docker, Chocolatey, etc.
     **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
-
+- [ ] Trigger the `promote-to-stable` stage of the **gocd-trial-installers** pipeline for the corresponding build. Use the VSM to locate the correct installer build for the release.
 ## API
 - [ ] Check new plugin-api.jar and update plugin java docs. (taken care by `upload-to-maven` pipeline)
 
