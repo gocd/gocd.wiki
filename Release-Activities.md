@@ -48,13 +48,6 @@ These are the release activities to be performed when releasing Go or GoCD.
 - [ ] Approve the PR (to update the helm) to https://github.com/kubernetes/charts to bump up the app version created via `upgrade-helm-chart-version` pipeline.
 
 
-## Commercial stuff
-
-- [ ] Bump versions for BC and PG jars.
-- [ ] Push BC and PG documentation to thoughtworks.com, if required.
-- [ ] Push BC and PG jars to the extensions app
-
-
 
 ## Publicize (Last activity in the release)
 - [ ] Send mail to Google groups - {go-cd,go-cd-dev}@googlegroups.com.
