@@ -46,7 +46,7 @@ These are the release activities to be performed when releasing Go or GoCD.
 
 ## Helm Chart
 - [ ] Approve the PR (to update the helm) to https://github.com/kubernetes/charts to bump up the app version created via `upgrade-helm-chart-version` pipeline.
-
+- [ ] Merge the PR (to update the helm) to https://github.com/gocd/helm-chart to bump up the app version created via `upgrade-helm-chart-version` pipeline.
 
 
 ## Publicize (Last activity in the release)
