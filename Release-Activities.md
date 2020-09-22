@@ -57,8 +57,6 @@ These are the release activities to be performed when releasing Go or GoCD.
 - [ ] Update version under gocd-business-continuity-test
 	- [ ] https://github.com/gocd/gocd-business-continuity-test/blob/master/pipeline-as-code/BC-testing.gocd.yaml#L41
 - [ ] Update version under installer-testing
-	- [ ] https://github.com/gocd/installer-testing/blob/master/pipeline-as-code/Installer-test-with-addons.gocd.yaml#L8
-	- [ ] https://github.com/gocd/installer-testing/blob/master/pipeline-as-code/Upgrade-testing-with-addons.gocd.yaml#L36
 	- [ ] https://github.com/gocd/installer-testing/blob/master/pipeline-as-code/installer-tests.gocd.yaml#L12
 
 ### Verify
