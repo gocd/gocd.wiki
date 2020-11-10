@@ -45,7 +45,6 @@ These are the release activities to be performed when releasing Go or GoCD.
   - [ ] GoCD server installer
 
 ## Helm Chart
-- [ ] Approve the PR (to update the helm) to https://github.com/kubernetes/charts to bump up the app version created via `upgrade-helm-chart-version` pipeline.
 - [ ] Merge the PR (to update the helm) to https://github.com/gocd/helm-chart to bump up the app version created via `upgrade-helm-chart-version` pipeline.
 
 
@@ -54,8 +53,6 @@ These are the release activities to be performed when releasing Go or GoCD.
 
 ## Post release
 
-- [ ] Update version under gocd-business-continuity-test
-	- [ ] https://github.com/gocd/gocd-business-continuity-test/blob/master/pipeline-as-code/BC-testing.gocd.yaml#L41
 - [ ] Update version under installer-testing
 	- [ ] https://github.com/gocd/installer-testing/blob/master/pipeline-as-code/installer-tests.gocd.yaml#L12
 
