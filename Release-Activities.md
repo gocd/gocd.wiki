@@ -30,9 +30,7 @@ These are the release activities to be performed when releasing Go or GoCD.
   - [ ] developer.go.cd
   - [ ] api.go.cd
   - [ ] plugin-api.go.cd
-  - [ ] verify the current release was added in https://github.com/gocd/docs.go.cd/blob/master/build.gocd.groovy#L3
 
-**NOTE:** Please verify whether versions are bumped up on all the websites and pipelines for the same are created on build.gocd.org
 
 ## Cloud images and installers 
 **NOTE**: Pipeline `publish-cloud-based-artifacts` creates and uploads the following.
