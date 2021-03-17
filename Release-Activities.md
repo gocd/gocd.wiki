@@ -51,7 +51,7 @@ These are the release activities to be performed when releasing Go or GoCD.
 
 ## Post release
 
-- [ ] Update version under installer-testing
+- [ ] Verify: Update version under installer-testing
 	- [ ] https://github.com/gocd/installer-testing/blob/master/pipeline-as-code/installer-tests.gocd.yaml#L12
 
 ### Verify
@@ -59,6 +59,19 @@ These are the release activities to be performed when releasing Go or GoCD.
 - [ ] A tag was created as `v<version>` in repository
 - [ ] A github release was created
 - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
+  - [ ] https://hub.docker.com/r/gocd/gocd-server
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-18.04
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
+  - [ ] https://hub.docker.com/r/gocd/gocd-server-centos-8
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-9
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.10
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.11
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.12
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.13
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-7
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-8
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-10
+
 
 ### Next steps
 
