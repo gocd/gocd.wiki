@@ -13,12 +13,12 @@ These are the release activities to be performed when releasing Go or GoCD.
 ## Publish GoCD.
 (**NOTE:** Publishing stable release will draft a GitHub release, resulting in sending an email about the GitHub release to the community who are watching/subscribed to [gocd/gocd](https://github.com/gocd/gocd). Hence we should make sure that the current release notes are available at www.gocd.org/releases before drafting a release.)
 
-- [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. 
+- [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. Do this via GitHub Actions: https://github.com/gocd/www.go.cd/actions
 - [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, Docker, Chocolatey, etc.
     **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
 - [ ] Trigger the `promote-to-stable` stage of the **gocd-trial-installers** pipeline for the corresponding build. Use the VSM to locate the correct installer build for the release. Start from the VSM of the `PublishStableRelease` pipeline, and then go to the VSM of the `installers` pipeline from that VSM. That'll get you the right run of the `gocd-trial-installers` pipeline to use. Test it and promote it to stable.
 ## API
-- [ ] Check new plugin-api.jar and update plugin java docs. (taken care by `upload-to-maven` pipeline)
+- [ ] Verify: Check new plugin-api.jar and update plugin java docs. (taken care by `upload-to-maven` pipeline)
 
 ## Website and Docs
 
@@ -35,10 +35,10 @@ These are the release activities to be performed when releasing Go or GoCD.
 ## Cloud images and installers 
 **NOTE**: Pipeline `publish-cloud-based-artifacts` creates and uploads the following.
 
-- [ ] Docker
+- [ ] Verify: Docker images
   - [ ] server images
   - [ ] agent images
-- [ ] chocolatey
+- [ ] Verify: Chocolatey installers
   - [ ] GoCD agent installer
   - [ ] GoCD server installer
 
@@ -56,8 +56,8 @@ These are the release activities to be performed when releasing Go or GoCD.
 
 ### Verify
 **post-release-github-activities pipeline for the first two tasks**
-- [ ] A tag was created as `v<version>` in repository
-- [ ] A github release was created
+- [ ] Verify: A tag was created as `<version>` (such as `21.2.0`) in repository
+- [ ] Verify: A Github release was created
 - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
   - [ ] https://hub.docker.com/r/gocd/gocd-server
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-18.04
