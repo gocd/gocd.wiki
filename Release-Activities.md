@@ -13,6 +13,7 @@ These are the release activities to be performed when releasing GoCD.
 ## Publish GoCD.
 (**NOTE:** Publishing stable release will draft a GitHub release, resulting in sending an email about the GitHub release to the community who are watching/subscribed to [gocd/gocd](https://github.com/gocd/gocd). Hence we should make sure that the current release notes are available at www.gocd.org/releases before drafting a release.)
 
+- [ ] Disable GoCD server timed backup if you don't want to be interrupted while doing this.
 - [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. Do this via GitHub Actions: https://github.com/gocd/www.go.cd/actions
 - [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, Docker, Chocolatey, etc.
     **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
