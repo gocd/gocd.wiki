@@ -1,6 +1,6 @@
 **WARNING**: Use this page as a "template", create a new issue with the contents of this page and do not alter this unless you're adding/removing item(s).
 
-These are the release activities to be performed when releasing Go or GoCD. 
+These are the release activities to be performed when releasing GoCD. 
 
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
