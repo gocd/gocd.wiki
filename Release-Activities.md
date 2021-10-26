@@ -20,6 +20,7 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Trigger the `promote-to-stable` stage of the **gocd-trial-installers** pipeline for the corresponding build. Use the VSM to locate the correct installer build for the release. Start from the VSM of the `PublishStableRelease` pipeline, and then go to the VSM of the `installers` pipeline from that VSM. That'll get you the right run of the `gocd-trial-installers` pipeline to use. Test it and promote it to stable.
 ## API
 - [ ] Verify: Check new plugin-api.jar and update plugin java docs. (taken care by `upload-to-maven` pipeline)
+- [ ] Enable/put back the GoCD server timed backup if you had disabled it earlier.
 
 ## Website and Docs
 
