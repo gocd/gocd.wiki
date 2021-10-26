@@ -21,7 +21,7 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Enable/put back the GoCD server timed backup if you had disabled it earlier.
 
 ## API
-- [ ] Verify: Check new plugin-api.jar and update plugin java docs. (taken care by `upload-to-maven` pipeline)
+- [ ] Verify: Check [new plugin-api.jar](https://search.maven.org/artifact/cd.go.plugin/go-plugin-api) and update plugin java docs. (taken care by `upload-to-maven` pipeline)
 
 ## Website and Docs
 
