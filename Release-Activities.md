@@ -4,7 +4,7 @@ These are the release activities to be performed when releasing GoCD.
 
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
-- [ ] Review issues of this milestone, close those fixed and tested. Move those yet to be fixed
+- [ ] Review issues of this milestone, close ones that are fixed and tested. Move those yet to be fixed
 
 ## Sanity Testing
 - [ ] On supported browsers
