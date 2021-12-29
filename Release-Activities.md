@@ -63,17 +63,19 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Verify: A Github release was created
 - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
   - [ ] https://hub.docker.com/r/gocd/gocd-server
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-18.04
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
   - [ ] https://hub.docker.com/r/gocd/gocd-server-centos-8
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-9
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.10
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.11
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.12
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.13
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-7
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-8
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-9
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-10
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-11
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.12
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.13
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.14
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.15
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-18.04
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-20.04
 
 
 ### Next steps
