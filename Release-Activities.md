@@ -6,6 +6,7 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Review pull requests for this milestone and take a call on testing.
 - [ ] Review issues of this milestone, close ones that are fixed and tested. Move those yet to be fixed
 - [ ] Use this to prepare release notes for www.gocd.org at https://github.com/gocd/www.go.cd
+- [ ] Ensure that `GO_VERSION_NEXT` in [build.gradle (link to example 21.4.0 version here)](https://github.com/gocd/gocd/blob/ea618ef3da14f3654a6936950e12e78316cea745/build.gradle#L115-L117) is correct.
 
 ## Sanity Testing
 - [ ] On supported browsers
