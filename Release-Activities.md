@@ -5,6 +5,7 @@ These are the release activities to be performed when releasing GoCD.
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
 - [ ] Review issues of this milestone, close ones that are fixed and tested. Move those yet to be fixed
+- [ ] Use this to prepare release notes for www.gocd.org at https://github.com/gocd/www.go.cd
 
 ## Sanity Testing
 - [ ] On supported browsers
@@ -16,7 +17,9 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Disable GoCD server timed backup if you don't want to be interrupted while doing this.
 - [ ] Deploy release notes for current release on www.gocd.org. Make sure those are available at www.gocd.org/releases. Do this via GitHub Actions: https://github.com/gocd/www.go.cd/actions
 - [ ] Kick off **PublishStableRelease** pipeline. This should trigger some downstream pipelines for websites, Docker, Chocolatey, etc.
-    **NOTE:** Trigger `PublishStableRelease` pipeline with options, specifying `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
+  1. Select the target version of the `code-sign` pipeline material to promote 
+  2. **NOTE** remember to manually select the right revision of the `codesigning` material, or fan-in won't trigger later. Usually this will be the latest commit, however you can check the VSM or materials of the `codesigning` build you are promoting to double-check. If it doesn't work, don't worry, you can re-run!
+  3. **NOTE** specify `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
 - [ ] Trigger the `promote-to-stable` stage of the **gocd-trial-installers** pipeline for the corresponding build. Use the VSM to locate the correct installer build for the release. Start from the VSM of the `PublishStableRelease` pipeline, and then go to the VSM of the `installers` pipeline from that VSM. That'll get you the right run of the `gocd-trial-installers` pipeline to use. Test it and promote it to stable.
 - [ ] Enable or put back the GoCD server timed backup if you had disabled it earlier.
 
