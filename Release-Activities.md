@@ -34,9 +34,21 @@ These are the release activities to be performed when releasing GoCD.
    - [ ] plugin-api.gocd.org
 - [ ] Verify that the various doc sites's `/current` are updated and a release branch was created. (This is done by **bump_up_docs_version**. Automatically triggered after publish stable release.)
   - [ ] docs.go.cd
+    - [ ] Verify that the GitHub action finished successfully: https://github.com/gocd/docs.go.cd/actions
+    - [ ] Verify that https://docs.gocd.org/ shows the correct "current" and "under development" links
+    - [ ] Verify that a new branch is created whose name is the same as the new release (not next release): https://github.com/gocd/docs.go.cd/branches/all
   - [ ] developer.go.cd
+    - [ ] Verify that the GitHub action finished successfully: https://github.com/gocd/developer.go.cd/actions
+    - [ ] Verify that https://developer.gocd.org/ shows the correct "current" and "under development" links
+    - [ ] Verify that a new branch is created whose name is the same as the new release (not next release): https://github.com/gocd/developer.go.cd/branches/all
   - [ ] api.go.cd
+    - [ ] Verify that the GitHub action finished successfully: https://github.com/gocd/api.go.cd/actions
+    - [ ] Verify that https://api.gocd.org/ shows the correct "current" and "under development" links
+    - [ ] Verify that a new branch is created whose name is the same as the new release (not next release): https://github.com/gocd/api.go.cd/branches/all
   - [ ] plugin-api.go.cd
+    - [ ] Verify that the GitHub action finished successfully: https://github.com/gocd/plugin-api.go.cd/actions
+    - [ ] Verify that https://plugin-api.gocd.org/ shows the correct "current" and "under development" links
+    - [ ] Verify that a new branch is created whose name is the same as the new release (not next release): https://github.com/gocd/plugin-api.go.cd/branches/all
 
 
 ## Cloud images and installers 
