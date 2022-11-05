@@ -105,7 +105,7 @@ These are the release activities to be performed when releasing GoCD.
   4. Hit `Create Project`.
   5. Upon project creation: Create a new column for `QA Done`
 - [ ] Merge (auto created) PR which updates `build.gradle` file to next revision: https://github.com/gocd/gocd/pulls
-- [ ] Verify: go-plugins build.gradle has been updated - https://github.com/gocd/go-plugins/blob/master/build.gradle#L25
+- [ ] Verify: go-plugins build.gradle has been updated - https://github.com/gocd/go-plugins/blob/master/build.gradle#L29
 - [ ] Close the related [milestone](https://github.com/gocd/gocd/milestones) and [project](https://github.com/gocd/gocd/projects)
 - [ ] Update all `GO_VERSION` in environmental variables (leave parameters as is) in cruise-config.xml file on build.go.cd 
 - [ ] Check if other plugins in https://github.com/gocd-contrib or https://github.com/gocd need a new version to be released
