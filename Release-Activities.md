@@ -75,7 +75,7 @@ These are the release activities to be performed when releasing GoCD.
 
 ### Verify
 **post-release-github-activities pipeline for the first two tasks**
-- [ ] Verify: A tag was created as `<version>` (such as `21.2.0`) in repository (https://github.com/gocd/gocd/tags)
+- [ ] Verify: A tag was created for the new version as `<version>` (such as `21.2.0`) in repository (https://github.com/gocd/gocd/tags)
 - [ ] Verify: A Github release was created (https://github.com/gocd/gocd/releases)
 - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
   - [ ] https://hub.docker.com/r/gocd/gocd-server
