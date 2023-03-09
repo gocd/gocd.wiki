@@ -79,7 +79,6 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Verify: A Github release was created (https://github.com/gocd/gocd/releases)
 - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
   - [ ] https://hub.docker.com/r/gocd/gocd-server
-  - [ ] https://hub.docker.com/r/gocd/gocd-server-centos-8
   - [ ] https://hub.docker.com/r/gocd/gocd-server-centos-9
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-7
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-8
