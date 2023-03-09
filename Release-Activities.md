@@ -5,7 +5,10 @@ These are the release activities to be performed when releasing GoCD.
 ## Review
 - [ ] Review pull requests for this milestone and take a call on testing.
 - [ ] Review issues of this milestone, close ones that are fixed and tested. Move those yet to be fixed
-- [ ] Use this to prepare release notes for www.gocd.org at https://github.com/gocd/www.go.cd
+- [ ] Use this to 
+  - [ ] prepare release notes for www.gocd.org at https://github.com/gocd/www.go.cd
+  - [ ] Update changelog on api.gocd.org
+  - [ ] Update changelog on plugin-api.gocd.org
 - [ ] Ensure that `GO_VERSION_NEXT` in [build.gradle (link to example 21.4.0 version here)](https://github.com/gocd/gocd/blob/ea618ef3da14f3654a6936950e12e78316cea745/build.gradle#L115-L117) is correct.
 
 ## Sanity Testing
@@ -29,9 +32,6 @@ These are the release activities to be performed when releasing GoCD.
 
 ## Website and Docs
 
-- [ ] Update changelog on:
-   - [ ] api.gocd.org
-   - [ ] plugin-api.gocd.org
 - [ ] Verify that the various doc sites's `/current` are updated and a release branch was created. (This is done by **bump_up_docs_version**. Automatically triggered after publish stable release.)
   - [ ] docs.go.cd
     - [ ] Verify that the GitHub action finished successfully: https://github.com/gocd/docs.go.cd/actions
@@ -87,10 +87,10 @@ These are the release activities to be performed when releasing GoCD.
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-10
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-11
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.13
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.14
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.15
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.16
+  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.17
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-18.04
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-20.04
   - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-22.04
