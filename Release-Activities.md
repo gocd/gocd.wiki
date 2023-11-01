@@ -30,6 +30,11 @@ These are the release activities to be performed when releasing GoCD.
 ## API
 - [ ] Verify: Check new plugin-api.jar at https://search.maven.org/artifact/cd.go.plugin/go-plugin-api or https://repo1.maven.org/maven2/cd/go/plugin/go-plugin-api/ and update plugin java docs. (taken care by `upload-to-maven` pipeline) -- might be delayed a bit.
 
+## Github
+**post-release-github-activities pipeline for the first two tasks**
+- [ ] Verify: A tag was created for the new version as `<version>` (such as `21.2.0`) in repository (https://github.com/gocd/gocd/tags)
+- [ ] Verify: A Github release was created (https://github.com/gocd/gocd/releases)
+
 ## Website and Docs
 
 - [ ] Verify that the various doc sites's `/current` are updated and a release branch was created. (This is done by **bump_up_docs_version**. Automatically triggered after publish stable release.)
@@ -50,20 +55,31 @@ These are the release activities to be performed when releasing GoCD.
     - [ ] Verify that https://plugin-api.gocd.org/ shows the correct "current" and "under development" links
     - [ ] Verify that a new branch is created whose name is the same as the new release (not next release): https://github.com/gocd/plugin-api.go.cd/branches/all
 
-
 ## Cloud images and installers 
 **NOTE**: Pipeline `publish-cloud-based-artifacts` creates and uploads the following.
 
 - [ ] Verify: Docker images
-  - [ ] server images
-  - [ ] agent images
+  - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
+    - [ ] https://hub.docker.com/r/gocd/gocd-server
+    - [ ] https://hub.docker.com/r/gocd/gocd-server-centos-9
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-8
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-9
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-10
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-11
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-12
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.15
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.16
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.17
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.18
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-20.04
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-22.04
 - [ ] Verify: Chocolatey installers
   - [ ] GoCD agent installer
   - [ ] GoCD server installer
 
 ## Helm Chart
 - [ ] Merge the PR (to update the helm) to https://github.com/gocd/helm-chart to bump up the app version created via `upgrade-helm-chart-version` pipeline.
-
 
 ## Publicize (Last activity in the release)
 - [ ] Send mail to Google groups - {go-cd,go-cd-dev}@googlegroups.com.
@@ -73,26 +89,8 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Verify: Update version under installer-testing
 	- [ ] https://github.com/gocd/installer-testing/blob/master/pipeline-as-code/installer-tests.gocd.yaml#L12
 
-### Verify
-**post-release-github-activities pipeline for the first two tasks**
-- [ ] Verify: A tag was created for the new version as `<version>` (such as `21.2.0`) in repository (https://github.com/gocd/gocd/tags)
-- [ ] Verify: A Github release was created (https://github.com/gocd/gocd/releases)
-- [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
-  - [ ] https://hub.docker.com/r/gocd/gocd-server
-  - [ ] https://hub.docker.com/r/gocd/gocd-server-centos-9
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-7
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-8
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-centos-9
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-10
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-11
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-12
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.15
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.16
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.17
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine-3.18
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-20.04
-  - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-22.04
+
+
 
 ### Next steps
 
