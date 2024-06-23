@@ -61,6 +61,7 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Verify: Docker images
   - [ ] Verify that the full description was updated on all relevant dockerhub repos in gocd organization - **taken care of by the publish-cloud-based-artifacts pipeline.**
     - [ ] https://hub.docker.com/r/gocd/gocd-server
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-almalinux-9
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-11
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-12
