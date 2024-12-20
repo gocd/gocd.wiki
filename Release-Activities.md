@@ -58,9 +58,6 @@ These are the release activities to be performed when releasing GoCD.
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-22.04
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-24.04
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-wolfi
-- Verify: Chocolatey installers
-  - [ ] GoCD agent installer https://community.chocolatey.org/packages/gocdagent#versionhistory
-  - [ ] GoCD server installer https://community.chocolatey.org/packages/gocdserver#versionhistory
 
 ## Helm Chart
 - [ ] Merge the PR (to update the helm) to https://github.com/gocd/helm-chart to bump up the app version created via `upgrade-helm-chart-version` pipeline.
