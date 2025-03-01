@@ -12,7 +12,7 @@ These are the release activities to be performed when releasing GoCD.
 - [ ] Ensure that `GO_VERSION_NEXT` in [build.gradle (link to example 21.4.0 version here)](https://github.com/gocd/gocd/blob/ea618ef3da14f3654a6936950e12e78316cea745/build.gradle#L115-L117) is correct (if no release expected before end of the year, roll over major version!).
 
 ## Sanity Testing
-- [ ] On supported browsers
+- [ ] On supported browsers (if necessary)
 - [ ] (Optional) Make sure the [test drive package works](https://www.gocd.org/test-drive-gocd.html?dl=latest) (starts up, registers an agent, and can build a pipeline).
 
 ## Publish GoCD.
@@ -24,7 +24,6 @@ These are the release activities to be performed when releasing GoCD.
   1. Select the target version of the `code-sign` pipeline material to promote 
   2. **NOTE** remember to manually select the right revision of the `codesigning` material, or fan-in won't trigger later. Usually this will be the latest commit, however you can check the VSM or materials of the `codesigning` build you are promoting to double-check. If it doesn't work, don't worry, you can re-run!
   3. **NOTE** specify `REALLY_REALLY_UPLOAD` environment variable with value `YES_I_REALLY_REALLY_WANT_TO_UPLOAD`.
-- [ ] Trigger the `promote-to-stable` stage of the **gocd-trial-installers** pipeline for the corresponding build. Use the VSM to locate the correct installer build for the release. Start from the VSM of the `PublishStableRelease` pipeline, and then go to the VSM of the `installers` pipeline from that VSM. That'll get you the right run of the `gocd-trial-installers` pipeline to use. Test it and promote it to stable.
 
 ## Github
 **post-release-github-activities pipeline triggers this**
