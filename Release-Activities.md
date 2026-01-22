@@ -53,6 +53,7 @@ These are the release activities to be performed when releasing GoCD.
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-alpine
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-11
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-12
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-debian-13
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-22.04
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-24.04
