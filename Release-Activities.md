@@ -57,6 +57,7 @@ These are the release activities to be performed when releasing GoCD.
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-docker-dind
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-22.04
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-24.04
+    - [ ] https://hub.docker.com/r/gocd/gocd-agent-ubuntu-26.04
     - [ ] https://hub.docker.com/r/gocd/gocd-agent-wolfi
 
 ## Helm Chart
